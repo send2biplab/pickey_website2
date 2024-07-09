@@ -72,10 +72,7 @@ export default function App() {
 
          
           <Route exact path="/test" component={ReviewCard} />
-          {/* <Route exact path="/hotel_list" component={HotelLlist} /> */}
-          {/* <Route exact path="/hotel_details" component={HotelDetails} /> */}
-          {/* <Route exact path="/hotel_filter" component={HotelFilter} /> */}
-          {/* <Route exact path='/user_profile' component={UserProfile} /> */}
+         
           <Route exact path="/user_profile" component={AccountSettings} />
           <Route exact path="/notification" component={Notification} />
           <Route path="/booking_page" component={BookingPage} />
