@@ -54,11 +54,11 @@ export default function App() {
     <div className="App">
       <Router>
         <Switch>
-          {/* <Route exact path="/" component={CarsHome} /> */}
+         
           <Route exact path="/" component={HomePage} />
           <Route path="/LogIn" component={LogIn} />
           <Route path="/sign_up" component={SignUp} />
-          {/* <Route exact path="/car" component={CarsHome} /> */}
+    
           <Route path="/car_list" component={car_list} />
           <Route path="/car_details" component={CarDetails} />
           <Route exact path="/car_filter/:seviceId" component={CarFilter} />
