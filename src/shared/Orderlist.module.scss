@@ -1,0 +1,407 @@
+.container {
+  // margin: 1rem 1.5rem 1rem 0.5rem;
+
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  margin-bottom: 1rem;
+
+  .hedaer_txt {
+    display: flex;
+    // justify-content: space-between;
+    font-size: 15px;
+    font-family: "Lato";
+    padding: 0px;
+    border: none;
+  }
+
+  .flex {
+    display: flex;
+    padding: 0px;
+    p {
+      font-style: normal;
+      font-family: sans-serif;
+      font-size: 13px;
+    }
+  }
+}
+
+.list_card_view {
+  border: none;
+  border-bottom: 1px solid #c1bcbc;
+}
+
+.card-text {
+  flex-direction: row;
+}
+.profile_img {
+  width: 14rem;
+
+  height: 10rem;
+
+  // margin: 0.5rem;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  // border-radius: 5%;
+}
+.pending {
+  color: red;
+}
+
+.sucess {
+  color: green;
+}
+
+.payout_btn {
+  background-color: #fff100;
+  padding: 0.2rem;
+  border-radius: 0.5rem;
+  box-shadow: 2px 3px grey;
+  // margin: 1rem;
+  margin-left: 62px;
+  margin-right: 35px;
+  margin-bottom: 10px;
+
+  h5 {
+    margin-top: 0.5rem;
+  }
+}
+.list_payout_btn {
+  background-color: #fff100;
+  padding: 0.1rem;
+  border-radius: 0.5rem;
+  box-shadow: 1px 1px 5px 1px grey;
+  margin-left: -2.5rem;
+  /* margin-right: 35px; */
+  margin-bottom: 10px;
+  // width: 100%;
+  h5 {
+    font-family: sans-serif !important;
+    font-size: 12px;
+    text-align: center;
+    font-weight: 600;
+    margin: 0px;
+    padding: 10px 0px !important;
+    // font-weight: 600;
+  }
+}
+
+.payout_reject {
+  background-color: #f81b1b;
+  padding: 0.2rem;
+  /* margin-top: 50px; */
+  border-radius: 0.2rem;
+  box-shadow: 0px 2px 5px 0px grey;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: #fff;
+  width: 100% !important;
+  margin-left: -2rem;
+  width: 30%;
+  font-family: sans-serif;
+  font-size: 14px;
+  margin-bottom: 10px;
+  h5 {
+    margin-top: 0.5rem;
+  }
+}
+.review_btn {
+  background-color: #fff100;
+  // border: none;
+  color: #070606;
+  padding: 4px 10px;
+  text-align: center;
+  text-decoration: none;
+  /* display: inline-block; */
+  font-family: sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  border-radius: 5px;
+  position: absolute;
+  // right: 50px;
+  // margin-top: 50px;
+  width: 8%;
+  box-shadow: 2px 2px 5px grey;
+  button {
+    border: none;
+    background: white;
+  }
+}
+.review_btnview {
+  background-color: #fff;
+  color: #070606;
+  padding: 8px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-family: sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 5px;
+  position: absolute;
+  right: 28px;
+  width: 11%;
+  box-shadow: 1px 1px 5px 1px grey;
+  border: 1px solid #c0bbbb;
+  button {
+    border: none;
+    background: white;
+  }
+}
+.list_btn {
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  display: grid;
+  grid-template-columns: 33% 33% 33%;
+  align-self: center;
+}
+
+.rating {
+  width: 2rem !important;
+}
+
+.rating_button {
+  width: 2rem !important;
+
+  background: yellow;
+}
+
+.no_rating {
+  width: 2rem !important;
+
+  background: rgb(228, 40, 7);
+}
+
+button {
+  border: none;
+
+  background: white;
+}
+
+div {
+  h6 {
+    font-size: 13px;
+    font-family: Lato;
+    font-style: italic;
+    margin: 10px;
+  }
+}
+.order_list_btn {
+  align-self: center;
+  display: grid;
+  width: 10%;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .payout_reject {
+    margin-left: 0px;
+    width: 50;
+  }
+  .container {
+    img {
+      width: 8rem;
+      height: 6rem;
+      margin: 0rem;
+    }
+    .flex {
+      display: grid;
+
+      grid-template-columns: 25% 50% 25%;
+      padding-bottom: 15px;
+
+      div {
+        padding-left: 0rem;
+        padding-right: 0rem;
+      }
+      .payout_btn {
+        padding: 0.2rem !important;
+
+        h5 {
+          font-size: 13px;
+        }
+      }
+    }
+
+    .card {
+      margin-bottom: 1rem;
+      .card-header {
+        font-size: 13px !important;
+      }
+    }
+    .review_btn {
+      background-color: #fff100; /* Green */
+      border: none;
+      color: rgb(7, 6, 6);
+      padding: 4px 10px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-family: Lato;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 16px;
+      border-radius: 5px;
+      position: absolute;
+      right: 50px;
+
+      button {
+        border: none;
+        background: white;
+      }
+    }
+  }
+
+  div {
+    p {
+      font-size: 12px;
+    }
+  }
+  .order_list_btn {
+    display: grid !important;
+    // width: 100%;
+    padding: 10px 0px;
+    height: 60px;
+    align-content: flex-end;
+
+    .list_payout_btn {
+      width: 100%;
+      margin-left: 2rem;
+      margin-top: 0rem;
+      border-radius: 4px;
+    }
+    .review_btnview {
+      width: 20%;
+      right: 20px;
+      margin-top: 0rem;
+    }
+    .payout_reject {
+      width: 100%;
+      padding: 8px;
+      margin-top: 0rem;
+      margin-bottom: 0.5rem;
+      margin-left: 2rem;
+    }
+  }
+}
+
+@media only screen and (max-width: 766px) {
+  .order_list_btn {
+    display: grid !important;
+    grid-template-columns: 50% 50% !important;
+    width: 100%;
+    padding: 10px 0px;
+    height: 60px;
+
+    .list_payout_btn {
+      width: 100%;
+      margin-left: 1rem;
+      margin-top: 0rem;
+    }
+    .review_btnview {
+      width: 35%;
+      right: 20px;
+      margin-top: 0rem;
+    }
+    .payout_reject {
+      width: 90%;
+      padding: 8px;
+      margin-top: 0rem;
+    }
+  }
+  .container {
+    .hedaer_txt {
+      font-size: 13px;
+      padding: 0px;
+    }
+    .profile_img {
+      width: 11rem;
+      height: 8rem;
+      margin-top: 1rem;
+    }
+
+    img {
+      width: 11rem;
+      height: 5rem;
+      margin-top: 1rem;
+    }
+
+    .flex {
+      display: flex;
+
+      flex-wrap: wrap;
+
+      text-align: center;
+
+      justify-content: center;
+    }
+
+    div {
+      .col-4 .align-self-center .mx-auto {
+        align-self: center;
+
+        margin: auto;
+
+        width: 57%;
+      }
+    }
+  }
+
+  div {
+    p {
+      font-size: 12px;
+    }
+  }
+
+  .payout_btn {
+    margin-left: 0.5rem;
+    // margin-right: 3.5rem;
+    width: 100%;
+    margin-top: 0rem;
+    margin-bottom: 20px;
+    padding: 0.2rem;
+
+    h5 {
+      font-size: 12px;
+    }
+  }
+  .list_payout_btn {
+    margin-left: 3.5rem;
+    width: 62%;
+    margin-top: 0rem;
+    margin-bottom: 20px;
+    padding: 0.2rem;
+
+    h5 {
+      font-size: 12px;
+    }
+  }
+
+  .review_btn {
+    width: 25%;
+    margin-top: 0rem;
+    button {
+      border: none;
+      background: white;
+    }
+  }
+  .review_btnview {
+    width: 25%;
+    // right: 70px;
+    // margin-top: 0.6rem;
+    // margin-bottom: 100px !important;
+  }
+  .payout_reject {
+    margin-left: 0px;
+  }
+}

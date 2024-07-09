@@ -1,0 +1,626 @@
+.header_container {
+  position: relative;
+
+  text-align: center;
+
+  .navigation_container {
+    width: 100%;
+
+    position: absolute;
+ 
+   // top: 0.5rem;
+
+    left: 0rem;
+  }
+
+  img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .header_links_container {
+    position: absolute;
+ 
+    bottom: -3rem;
+
+    left: 1.5rem;
+
+    top: 25rem;
+
+    .header_links {
+      width: 31rem;
+
+      display: flex;
+
+      align-items: center;
+      cursor: pointer;
+
+      div {
+        display: flex;
+
+        align-items: center;
+
+        img {
+          width: 3.5rem;
+
+          height: auto;
+
+          margin-right: 0.3rem;
+        }
+      }
+    }
+  }
+  .itemText {
+    // marginBottom: -13,
+    //                     fontSize: 12,
+    //                     fontWeight: "bold",
+    //                     fontFamily: "sans-serif",
+    //                     fontStyle: "normal",
+    margin-bottom: 0px;
+    font-size: 15px;
+    font-weight: 900;
+    font-family: sans-serif;
+    font-style: normal;
+  }
+
+  .rdrCalendarWrapper .pickerPosition {
+    color: #000000;
+    font-size: 12px;
+    position: absolute;
+    /* align-items: center; */
+    // margin-left: 380px;
+    z-index: 5;
+  }
+  .picker_width {
+    width: 28rem !important;
+    margin-left: -10px !important;
+    position: relative;
+    // flex-direction: row;
+    // display: flex;
+
+    input {
+      font-size: 12px;
+      padding: 0.9rem !important;
+      margin-top: 0.1rem;
+      width: 24rem;
+      margin-left: 0.5rem;
+    }
+  }
+
+  .header_form_container {
+    position: relative;
+
+    // .left_orn {
+    //   width: 70%;
+    // }
+    form {
+      display: flex;
+
+      flex-wrap: wrap;
+
+      padding: 1rem;
+      /* margin */
+      border-radius: 0rem 0.5rem 0.5rem 0.5rem;
+
+      background: #fff;
+
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+
+      label {
+        display: block;
+      }
+
+      input {
+        width: 100%;
+        height: 2rem;
+        border: 1px solid gray;
+        margin-bottom: 0.5rem;
+        border-radius: 0.3rem;
+        background: #fff;
+        padding: 0.5rem;
+      }
+
+      // div {
+
+      //     margin: 1.5rem 1rem 1.9rem 1rem;
+
+      //     border-right: 1px solid #33331a;
+
+      // }
+    }
+
+    img {
+      width: 10rem;
+      height: 2.5rem;
+      position: absolute;
+      bottom: -1.3rem;
+      right: 0rem;
+    }
+    .button {
+      background-color: #2a2c2a; /* Green */
+      border: none;
+      color: rgb(242, 255, 65);
+      padding: 6px 32px;
+      text-align: center;
+      display: inline-block;
+      font-size: 16px;
+
+      font-family: Lato;
+
+      width: 10rem;
+
+      height: 2.5rem;
+
+      position: absolute;
+
+      border-radius: 5px;
+
+      bottom: -1.3rem;
+      right: 0rem;
+
+      cursor: pointer;
+    }
+  }
+}
+.gridContainer {
+  margin-top: 70px;
+  height: 120px;
+  width: 100%;
+  border: 1px solid;
+  border-color: #000000;
+  border-radius: 10px;
+}
+.colMargin {
+  margin-top: 20px !important;
+}
+
+.autoComplete {
+  width: 100%;
+  padding-left: 2px;
+  height: 30px;
+  font-size: 15px;
+  font-family: sans-serif;
+  border-radius: 3px;
+  color: #3b2a1a;
+  border: 1px solid #c7bfbf;
+}
+.inputStyle {
+  width: 100%;
+  text-align: center;
+}
+.dateRange {
+  position: absolute;
+  z-index: 2;
+  top: 50px;
+  right: 300px;
+}
+
+.dropdown {
+  margin-left: 5px;
+  height: 30px;
+  width: 100%;
+}
+.searchButtonContainer {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.searchButton {
+  height: 30px;
+  background-color: #2a2c2a;
+  color: #fff100;
+  padding-left: 50px;
+  padding-right: 50px;
+  border-radius: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-family: sans-serif;
+  font-size: 17px;
+}
+.searchSection {
+  // margin-top: 70px;
+  height: 120px !important;
+  width: 100%;
+  border: 1px solid;
+  border-color: #000000;
+  border-radius: 10px;
+}
+.searchSectionhome {
+  margin-top: 70px;
+  height: 120px !important;
+  width: 100%;
+  border: 1px solid;
+  border-color: #000000;
+  border-radius: 10px;
+}
+.grid_container{
+  display: grid;
+  grid-template-columns: 25% 30% 24% 20%;
+  margin: 0rem 0rem 0.7rem 0rem;
+  .margin_up {
+    align-self: center;
+  }
+  .margin_up label {
+    font-size: 14px;
+    font-family: sans-serif;
+    color: #737070;
+  }
+}
+.auto_complete{
+  margin-left: 5px !important;
+  margin-right: 5px !important;
+  margin-top: 20px;
+}
+.displayfles {
+  flex: 1;
+  display: flex;
+}
+.display_time {
+  display: flex;
+}
+// .end_header{
+//   margin-top: -24px !important;
+// }
+.marginright {
+  // margin-right: 4px;
+  flex: 0.5;
+  input {
+    width: 9.5rem;
+    // margin-right: 1rem;
+  }
+}
+
+.date_picker_margin {
+  margin-top: 20px;
+  margin-right: 5px;
+  // width: 70%;
+  // margin-right: 4px;
+  input {
+    height: 1.9rem !important;
+    border: 1px solid #c7bfbf;
+    border-radius: 3px !important;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #0b0b0b;
+  }
+}
+// .date_picker {
+//   .input_tag {
+//     height: 2.2rem !important;
+//     padding: 1rem !important;
+//     background-color: "#000";
+//   }
+// }
+// .react-calendar-datetime-picker .input-picker .input-picker--input
+.startTime {
+  margin-top: 20px;
+}
+.endTime {
+  margin-top: 20px;
+  margin-left: 5px;
+  margin-right: 10px;
+}
+.icon_margin {
+  margin-left: 2px;
+  margin-right: 2px;
+}
+.margin_up {
+  margin-top: 2px;
+  color: gray;
+  font-size: 15px;
+  font-family: sans-serif;
+}
+.category_section {
+  margin-left: 46px !important;
+  margin-right: 5px !important;
+  margin-top: 20px;
+}
+
+#react-aria6965302115-2 {
+  height: 1.89rem !important;
+  width: 10rem !important;
+  margin-top: 0rem !important;
+  border-radius: 0rem !important;
+  border: 1px solid #4f4f4f !important;
+  background: transparent !important;
+}
+
+.dropdown_toggle {
+  height: 1.89rem !important;
+  width: 10rem !important;
+  margin-top: 0rem !important;
+  border-radius: 2px !important;
+  border: 1px solid #c7bfbf !important;
+  background: white;
+  font-size: 15px;
+    font-family: sans-serif;
+}
+// @media only screen and (min-width: 992px) and (max-width: 1199px) {
+// .marginright.input{
+//   width: 8.8rem !important;
+// }
+// }
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .slick-dots{
+    display: none !important;
+  }
+  .header_container {
+    // margin: 1rem 1rem 4rem 1rem;
+    margin: 0rem 1rem 1rem 1rem;
+    position: relative;
+    .navigation_container {
+      top: 0rem;
+    }
+    .header_links_container {
+      position: absolute;
+      top: 13.5rem;
+      left: 1.5rem;
+    }
+  }
+  .grid_container {
+    display: grid;
+    grid-template-columns: 22% 25% 31% 20%;
+  }
+
+  .category_section {
+    margin-left: 5px !important;
+  }
+
+  label {
+    font-size: 14px;
+  }
+
+  .dropdown_toggle {
+    width: 8rem !important;
+  }
+
+  .header_form_container {
+    width: 96.5%;
+  }
+
+  form {
+    label {
+      font-size: 13px;
+    }
+  }
+  .marginright {
+    // margin-right: 4px;
+    input {
+      width: 6.5rem;
+      margin-right: 0rem !important;
+    }
+  }
+}
+// @media only screen and (min-width: 820px) and (max-width: 1180px) {
+//   .ipad_view button{
+//     display: block;
+//   }
+// }
+
+@media only screen and (min-width: 320px) {
+  .header_links_container {
+    top: 6rem;
+  }
+}
+
+@media only screen and (min-width: 481px) {
+  .header_links_container {
+    top: 6.5rem;
+  }
+}
+@media only screen and (max-width: 766px) {
+  .itemText{
+    margin-bottom: 0px;
+    margin-left: 0px !important;
+    font-size: 10px !important;
+    font-weight: 900;
+    font-family: sans-serif;
+    font-style: normal;
+  }
+  .marginright {
+    flex: 0.98;
+  }
+  .dropdown_toggle {
+    width: 100% !important;
+  }
+
+  .category_section {
+    margin-left: 5px !important;
+  }
+
+  .header_container {
+    position: relative;
+    margin-bottom: -6.5rem;
+    .navigation_container {
+      width: 100%;
+      position: absolute;
+      top: 0rem;
+      left: 0rem;
+    }
+    .slick_image {
+      margin-top: 3rem !important;
+    }
+
+    // img {
+    //   height: 17rem;
+    // }
+
+    .header_links_container {
+      position: absolute;
+
+      top: 8.8rem;
+
+      left: 1rem;
+
+      .header_links {
+        width: 35%;
+
+        //justify-content: center;
+
+        /* margin */
+
+        div {
+          width: 100%;
+
+          //  height: 5rem;
+
+          img {
+            // display: none;
+
+            width: 2rem;
+            height: auto !important;
+            margin-right: 0.3rem;
+          }
+
+          span {
+            width: 5rem;
+          }
+        }
+      }
+    }
+    .display_time {
+      display: grid;
+      grid-template-columns: 50% 50%;
+    }
+    .colMargin {
+      width: "100%" !important;
+    }
+
+    .header_form_container {
+      width: 80%;
+      position: relative;
+      form {
+        border-radius: 0.5rem;
+        label {
+          width: 100%;
+          display: block;
+          font-size: 13px;
+        }
+
+        input {
+          // width: 100%;
+
+          // height: 1rem;
+
+          // font-size: 13px;
+
+          width: 18.5rem !important;
+          height: 2rem;
+          border: 1px solid gray;
+          margin-bottom: 0.5rem;
+          border-radius: 0.3rem;
+          background: #fff;
+          font-size: 13px;
+          padding: 0.5rem;
+        }
+      }
+      img {
+        // position: absolute;
+        // bottom: -1.9rem;
+        // right: 1rem;
+        position: unset;
+        display: block;
+        margin: auto;
+        margin-top: 0.5rem;
+      }
+    }
+    .picker_width {
+      width: 28rem !important;
+      margin-left: -10px !important;
+      div {
+        border-right: unset;
+        // margin: 1rem          ;
+        width: 100% !important;
+        margin-left: 0.3rem;
+      }
+    }
+  }
+  .gridContainer {
+    margin-top: 7rem !important;
+    height: auto !important;
+  }
+  .grid_container {
+    grid-template-columns: 100%;
+    margin: 0.2rem;
+  }
+  .date_picker_margin {
+    margin-right: 0px;
+    input {
+      width: 97% !important;
+      margin-left: 5px;
+      margin-right: 0px !important;
+      text-align: left !important;
+    }
+  }
+  .searchSection {
+    // margin-top: 117px !important;
+    height: auto !important;
+  }
+  .searchSectionhome {
+    margin-top: 117px !important;
+    height: auto !important;
+  }
+
+  .inputStyle {
+    // width: "100%", textAlign: "center"
+    width: 100%;
+    text-align: start;
+  }
+  .option {
+    width: 100%;
+  }
+
+  .startTime {
+    margin-top: 20px;
+    margin-right: 10px;
+  }
+  .endTime {
+    margin-left: 0px;
+  }
+  .searchButtonContainer {
+    padding-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+  }
+  .dateRange {
+    right: -200px !important;
+    top: 0px;
+
+    margin: 1rem;
+
+    .datepickerWidth {
+      // background: aqua;
+      width: 50% !important;
+      top: 10px !important;
+      // flex: 0.5 !important;
+    }
+  }
+  // .onResponsive {
+  //   display: none;
+  // }
+  .unselected {
+    margin-left: 2.5rem;
+  }
+}
+
+@media only screen and (max-width: 766px) {
+
+  .date_picker_margin {
+    margin-right: 0px;
+    // margin-top: 5px;
+    input {
+      width: 98% !important;
+    }
+  }
+  .auto_complete {
+    margin-top: 5px;
+  }
+  .category_section {
+    margin-top: 5px;
+  }
+}

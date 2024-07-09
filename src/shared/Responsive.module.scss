@@ -1,0 +1,26 @@
+// .responsive {
+
+//     display: flex;
+
+//     flex-wrap: wrap;
+
+//     /* margin */
+
+//     justify-content: center;
+
+//     align-items: center;
+
+// }
+
+.responsive {
+    display: flex;
+    flex-wrap: wrap;
+    /* margin */
+    justify-content: center;
+    align-items: center;
+}
+@media only screen and (max-width: 767px) {
+    .responsive {
+        display: contents;
+    }
+}

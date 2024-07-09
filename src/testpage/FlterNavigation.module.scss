@@ -1,0 +1,162 @@
+
+.filter_navigation {
+
+    width: 86.5%;
+
+
+
+    position: fixed;
+
+    z-index: 100;
+
+
+    background: #fff;
+    box-shadow: 0 4px 3px 0 rgba(0,0,0,0.2);
+
+    .pickey {
+
+        width: 7rem;
+
+        height: auto;
+
+        margin-left: 1rem;
+
+    }
+
+}
+
+.flter_navigation_form {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    /* margin */
+
+    justify-content: space-evenly;
+
+
+    border-radius: 0rem 0rem 0.5rem 0.5rem;
+
+
+    label {
+
+        width: 100%;
+
+        display: block;
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 1rem;
+        line-height: 1.5rem;
+
+        color: #262626;
+
+    }
+
+
+    input {
+
+        font-size: 0.9rem;
+        line-height: 1rem;
+        font-family: Lato;
+        font-style: normal;
+        font-weight: normal;
+
+
+        margin-top: 0;
+
+        border: none;
+        outline: none;
+        color: #262626;
+
+        border-bottom: 1px solid #9a9a9a;
+
+    }
+
+    input[type=date] {
+        margin-left: -1rem;
+        font-size: 0.9rem;
+    }
+
+    input[type=time] {
+        font-size: 0.9rem;
+    }
+
+
+    // input[type=text] {
+    //     margin-top: 1rem;
+    // }
+
+
+    div {
+
+        margin: 0rem 1rem;
+
+        img {
+
+            width: 1.9rem;
+
+            height: auto;
+
+            margin-top: 1rem;
+
+        }
+
+    }
+
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1030px) {
+
+
+    .filter_navigation {
+
+        width: 90%;
+
+    }
+
+    .flter_navigation_form {
+
+        div {
+
+            margin: 0rem 0.5rem;
+
+            img {
+
+                margin-top: 0.5rem;
+
+            }
+
+        }
+
+    }
+
+}
+
+@media only screen and (max-width: 766px) {
+
+
+    .filter_navigation {
+        width: 103%;
+
+        padding: 1rem;
+
+        margin-left: -1rem;
+
+
+        position: fixed;
+
+        z-index: 100;
+
+        background: #fff;
+
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
+        
+    }
+
+}

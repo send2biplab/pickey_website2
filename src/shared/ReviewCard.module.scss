@@ -1,0 +1,35 @@
+.review_card {
+
+    padding: 0rem 1rem 1rem 0rem;
+
+    margin: 0rem 1rem 1rem 0rem;
+
+    display: flex;
+
+    border-bottom: 1px solid #9a9a9a;
+
+    img {
+
+        width: 3.5rem;
+
+        height: auto;
+
+        margin-right: 0.5rem;
+
+        object-fit: cover;
+        object-position: center;
+        border-radius: 50%;
+
+    }
+
+    .review_container {
+
+        max-width: 21rem;
+
+        height: auto;
+
+        margin-top: 0.3rem;
+
+    }
+
+}

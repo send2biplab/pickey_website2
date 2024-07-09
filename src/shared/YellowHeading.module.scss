@@ -1,0 +1,52 @@
+.yellow_heading_conrainer {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+
+    div {
+        padding: 0.9rem;
+
+        margin: 0.1rem 0rem 0.1rem 0rem;
+    
+        background: #fff433;
+        color: #262626;
+    }
+
+    h1 {
+
+      
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 1.1rem;
+        line-height: 1re;
+
+        text-align: center;
+       
+        margin-bottom: 0;
+        
+        /* identical to box height */
+
+
+    }
+
+    img {
+
+        width: 3.5rem;
+
+        height: auto;
+
+        display: block;
+
+        margin: auto;
+
+        margin-bottom: 1.3rem;
+        
+    }
+
+}

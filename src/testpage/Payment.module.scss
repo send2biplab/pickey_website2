@@ -1,0 +1,89 @@
+.content {
+  height: 100%;
+
+  width: 100%;
+
+  padding: 1rem;
+
+  padding-top: 6rem;
+
+  
+  // background-color: red;
+
+}
+.card {
+  max-width: 540px;
+
+  margin-bottom: 3rem;
+}
+.text {
+
+ text-align: center;
+
+ color: #FFF100;
+
+ font-family: 'Lato';
+
+ padding-top: 2px;
+
+}
+.container{
+
+  display: flex;
+
+ flex-direction: row;
+
+  margin: 1rem;
+}
+.host{
+
+  border-bottom: 1px;
+
+  border-color: darkgray;
+
+  flex-direction: row;
+
+  display: flex;
+
+}
+.totalcart{
+
+  display: flex;
+
+  flex-direction: row;
+
+  justify-content: space-between;
+
+  margin: 2px;
+
+  background-color:  #C4C4C4;
+
+ padding-top: 0.5rem;
+
+ padding-left: 1rem;
+}
+.ovalebtn{
+
+
+  display: flex !important;
+
+  background-color: #FFF100;
+  
+  border: none;
+ 
+  color: black;
+  
+  padding: 8px;
+ 
+  text-align: center;
+ 
+  text-decoration: none;
+  
+  display: inline-block;
+  
+  font-size: 14px;
+  
+  margin: 0px 4px;
+
+  border-radius: 25px;
+}

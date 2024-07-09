@@ -1,0 +1,73 @@
+
+
+h1{
+
+    font-family: Lato;
+    // font-style: italic;
+    font-weight: 500; 
+    font-size: 38px;
+    font-style: normal;
+}
+
+.top_banner{
+
+    height: 12rem !important;
+
+    background: black !important;
+}
+.policy_banner{
+
+    height: 12rem !important;
+
+    background: rgb(100, 100, 94) !important;
+
+    
+    h2{
+
+        font-family: Lato;
+
+    }
+    p{
+
+      //  color: white;
+
+        text-align: justify;
+
+
+    }
+
+    li{
+
+        display: flex;
+    }
+
+    .svg{
+
+        margin: 1rem;
+        width: 2rem;
+
+    }
+
+}
+
+@media only screen and  (max-width: 1023px) {
+
+    p{
+       // color: white;
+
+        text-align: justify;
+
+    }
+
+}
+
+@media only screen and  (min-width: 767px){
+
+    p{
+        //color: white;
+
+        text-align: justify;
+
+    }
+
+}

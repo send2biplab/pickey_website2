@@ -1,0 +1,57 @@
+.notification_card {
+
+    padding: 1rem;
+
+    margin: 0.5rem 1rem;
+
+    border-bottom: 1px solid #cacaca;
+
+    h1 {
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 1rem;
+        line-height: 1.5rem;
+        /* identical to box height */
+
+
+        color: #ff6105;
+
+
+    }
+
+    p, h2 {
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 0.7rem;
+        line-height: 1rem;
+
+        color: #6a6a69;
+
+    }
+
+    h6 {
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 10px;
+        line-height: 12px;
+        /* identical to box height */
+
+
+        color: #25BF2C;
+
+    }
+
+}
+
+
+@media only screen and (max-width: 766px) {
+    .notification_card p{
+    margin: 0rem;
+    }
+}

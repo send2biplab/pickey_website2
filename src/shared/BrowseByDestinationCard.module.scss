@@ -1,0 +1,164 @@
+.destination_card {
+
+        width: 10rem;
+
+        height: 10rem;
+
+        margin: 1rem 0rem 1.5rem 0rem;
+
+        border-radius: 1rem;
+
+        text-align: center;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
+
+        img {
+
+            width: 4.5rem;
+
+            height: auto;
+
+            margin: 1.5rem 1rem 0.5rem 1rem;
+
+
+            object-fit: contain;
+
+            object-position: "center";
+
+
+        }
+
+        h1 {
+
+            font-family: Lato;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 0.9rem;
+            line-height: 1rem;
+            /* identical to box height */
+
+            margin-top: 1.5rem;
+
+            color: #262626;
+
+        }
+
+}
+
+
+@media only screen and (min-width: 1023px) and (max-width: 1024px) { 
+
+    .destination_card {
+
+    
+        width: 90%;
+
+        height: 10rem;
+
+        display: block;
+
+        margin: auto;
+
+        margin-top: 1rem;
+
+        margin-bottom: 1rem;
+
+        border-radius: 1rem;
+
+        text-align: center;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
+        img {
+
+            width: 7.5rem;
+
+        }
+
+    }
+
+}
+
+
+@media only screen and (max-width: 767px) {
+
+    .destination_card {
+
+    
+        // width: 90%;
+
+        height: 10rem;
+
+        display: block;
+
+        // margin: auto;
+
+        margin-top: 1rem;
+
+        margin-bottom: 1rem;
+
+        border-radius: 1rem;
+
+        text-align: center;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
+
+        img {
+
+            width: 6rem;
+
+            height: auto;
+
+            margin: 0;
+
+
+            object-fit: contain;
+
+            object-position: "center";
+
+
+        }
+
+        h1 {
+
+            font-family: Lato;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 0.9rem;
+            line-height: 1rem;
+            /* identical to box height */
+
+            margin-top: 1.5rem;
+
+            color: #262626;
+
+        }
+
+}
+
+
+}

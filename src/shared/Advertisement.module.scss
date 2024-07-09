@@ -1,0 +1,68 @@
+.advertisement_grid {
+
+    display: grid;
+
+    grid-template-columns: 50% 50%;
+
+    align-items: center;
+
+    /* margin */
+
+    div {
+
+        img {
+            width: 90%;
+            height: auto;
+            margin: 1rem 1rem 1rem 0rem;
+        }
+
+        p {
+            
+            width: 95%;
+
+            height: auto;
+
+            margin: 1rem;
+
+            font-family: Lato;
+            font-style: italic;
+            font-weight: 500;
+            font-size: 1rem;
+            line-height: 1.5rem;
+
+            color: #262626;
+
+
+        }
+
+    }
+
+}
+
+@media only screen and (max-width: 767px) {
+
+    .drive_car_grid {
+
+        display: grid;
+
+        grid-template-columns: 100%;
+
+        div {
+
+            p {
+
+                width: 90%;
+
+            }
+
+            img {
+
+                width: 100%;
+
+            }
+
+        }
+
+    }
+
+}

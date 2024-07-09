@@ -1,0 +1,136 @@
+.nav_links_container {
+
+    position: relative;
+
+
+    margin: 1rem 0rem;
+
+    border-radius: 5px;
+
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+
+
+    .became_a_host_btn {
+
+        padding: 0.5rem;
+
+        margin: 0.5rem;
+
+        border: 1px solid #000;
+
+    }
+
+    .nav_ul_container {
+
+        position: absolute;
+
+        right: 1rem;
+
+        top: 1rem;
+
+        ul {
+
+            li {
+                display: inline;
+    
+                font-family: Lato;
+                font-style: normal;
+                font-weight: bold;
+                font-size: 1rem;
+                /* identical to box height */
+    
+                margin: 1rem;
+    
+                color: #000 !important;
+
+                input {
+
+                    width: 13rem;
+                    
+                    height: auto;
+
+
+                    border: none;
+
+                    outline: none;
+
+                }
+
+                   
+                img {
+
+                    width: 1rem;
+
+                    height: auto;
+
+                }
+
+            }
+            
+        }
+
+        .user_profile {
+
+            width: 1.5rem;
+
+            height: auto;
+
+        }
+
+    }
+
+   
+
+    .pickey {
+
+        width: 7rem !important;
+
+        height: 2.5rem !important;
+
+        border-radius: 3px;
+
+    }
+
+    
+
+}
+
+@media only screen and (max-width: 770px) {
+
+    .nav_links_container {
+
+        .nav_ul_container {
+
+            position: unset;
+
+            position: relative;
+
+            ul {
+
+                margin-top: 3.5rem;
+
+                li {
+
+                    display: block;
+
+                    text-align: center;
+
+                    margin: 0.5rem;
+
+                }
+            }
+
+            .user_profile {
+
+                position: absolute;
+
+                top: -1.9rem;
+
+                margin-left: -0.5rem;
+
+            }
+        }
+
+    }
+
+}

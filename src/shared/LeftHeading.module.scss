@@ -1,0 +1,23 @@
+.left_heading {
+
+      text-align: left;
+
+            font-family: Lato;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            text-align: center;
+            margin: 0.5rem;
+
+            color: #262626;
+
+}
+
+
+
+@media only screen and (max-width: 766px) {
+      .left_heading {
+            text-align: left;
+      }
+}

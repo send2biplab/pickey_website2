@@ -1,0 +1,502 @@
+.all_cars_container {
+  h5 {
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+    margin: 1rem 1rem 1rem 11%;
+    color: #262626;
+  }
+  h2 {
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+    margin-left: 11%;
+    // margin-top: 1rem;
+    color: #262626;
+  }
+  h3 {
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 800;
+    font-size: 1.5rem;
+    line-height: 1.9rem;
+    margin: 0.5rem 1rem 1.5rem 11%;
+    color: #262626;
+    span {
+      color: #ccc100;
+      text-transform: capitalize;
+    }
+  }
+  .no_more_heading {
+    padding: 0.5rem;
+    margin: 0.3rem;
+    text-align: center;
+    font-family: Lato;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    /* identical to box height */
+    border-radius: 0.5rem;
+    color: #262626;
+    background: #fff100;
+  }
+}
+.picker_width {
+  // width: 24rem !important;
+  // flex: 0.7;
+  // justify-content: space-between;
+  // display: flex;
+  flex-direction: row;
+  align-self: center !important;
+  margin-top: 1.1rem;
+  margin-right: 0.2rem;
+  margin-left: 0.5rem;
+
+  div {
+    .react-calendar-datetime-picker .calender-modal {
+      bottom: 0px;
+    }
+    input {
+      height: 1.93rem !important;
+      border-radius: 0px !important;
+    }
+  }
+}
+.search_btn {
+  // background: yellow;
+  // padding: 0.8rem;
+  // flex: 0.3;
+  // border-radius: 50%;
+  // box-shadow: 3px 3px #888888;
+  // justify-content: flex-end;
+  text-align: end !important;
+  margin-top: 2rem !important;
+  margin-right: 1.5rem !important;
+  .search_img {
+    width: 2rem !important;
+    cursor: "pointer";
+  }
+}
+.grid_container {
+  display: grid;
+  grid-template-columns: 25% 30% 35% 10% !important;
+  margin: 0rem 0rem 0.7rem 0rem;
+  .margin_up {
+    align-self: center;
+  }
+  .margin_up label {
+    font-size: 14px;
+    font-family: sans-serif;
+    color: #737070;
+  }
+}
+
+
+.category_section {
+  margin-left: 25px !important;
+  margin-right: 5px !important;
+  margin-top: 18px;
+}
+.dropdown_toggle {
+  height: 1.89rem !important;
+  // width: 10rem !important;
+  margin-top: 0rem !important;
+  border-radius: 2px !important;
+  border: 1px solid #4f4f4f !important;
+  background: white;
+}
+.autocomplete_sec {
+  // flex-direction: row;
+  // display: flex;
+  // display: grid;
+  // grid-template-columns: 55% 75% 15%;
+  margin-left: 5px !important;
+  margin-right: 5px !important;
+  margin-top: 20px;
+  input{
+    border: 1px solid #c7bfbf;
+    border-radius: 2px;
+    font-size: 15px;
+    font-family: sans-serif;
+  }
+}
+.search_cars_container {
+  width: 80%;
+  display: block;
+  margin: auto;
+  position: relative;
+  border-radius: 1rem;
+  border: 1px solid rgba(12, 12, 12, 0.667);
+  margin-bottom: 1rem;
+  form {
+    display: flex;
+    //flex-wrap: wrap;
+    /* margin */
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0rem 0rem 0.5rem 0.5rem;
+    label {
+      width: 100%;
+      display: block;
+    }
+    input {
+      width: 100%;
+      height: 1rem;
+      font-size: 0.9rem;
+      border: none;
+      outline: none;
+    }
+    input[type="date"] {
+      margin-left: -0.5rem;
+    }
+    div {
+      margin: 0.5rem;
+      img {
+        width: 3rem;
+        height: auto;
+      }
+    }
+  }
+}
+
+.search_cars_containerFilter {
+  width: 80%;
+  display: block;
+  margin: auto;
+  position: relative;
+  border-radius: 1rem;
+  border: 1px solid rgba(12, 12, 12, 0.667);
+  margin-bottom: 1rem;
+  form {
+    display: flex;
+    //flex-wrap: wrap;
+    /* margin */
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0rem 0rem 0.5rem 0.5rem;
+    label {
+      width: 100%;
+      display: block;
+    }
+    input {
+      width: 100%;
+      height: 1rem;
+      font-size: 0.9rem;
+      border: none;
+      outline: none;
+    }
+    input[type="date"] {
+      margin-left: -0.5rem;
+    }
+    div {
+      margin: 0.5rem;
+      img {
+        width: 3rem;
+        height: auto;
+      }
+    }
+  }
+}
+.search_cars_containerresponsive {
+  display: none;
+}
+
+.add_filter_container {
+  margin: 1rem 9%;
+  h5 {
+    width: 12rem;
+  }
+  img {
+    width: 7.7rem;
+    height: auto;
+    margin-right: 0.7rem;
+  }
+}
+.load_btn {
+  margin: auto;
+  // padding: 0.5rem;
+  justify-content: center;
+  width: 37%;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid gray;
+}
+.date_picker_margin {
+  // change
+  margin-top: 18px;
+  margin-right: 5px;
+  margin-left: 4px !important;
+  // width: 70%;
+  // margin-right: 4px;
+  input {
+    height: 1.9rem !important;
+  }
+}
+.marginright {
+  margin-right: 4px;
+  // flex:.5;
+  width: 100% !important;
+  input {
+    width: 8rem;
+    border: 1px solid #c7bfbf;
+    border-radius: 2px;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-top: 2px;
+    // margin-right: 1rem;
+  }
+}
+.display_time {
+  display: flex;
+  margin-left: 6px;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .grid_container {
+    display: grid;
+    // grid-template-columns: 20% 22% 30% 22% 8% !important;
+    grid-template-columns: 25% 25% 40% 8% !important;
+  }
+  .category_section {
+    margin-top: 19px;
+    margin-left: 22px !important;
+  }
+  label {
+    font-size: 12px !important;
+  }
+  .picker_width {
+    width: 10rem !important;
+    padding-right: 0.4rem;
+    margin-left: 0rem;
+    margin-top: 1.1rem;
+    label {
+      font-size: 15px;
+      //  margin-top: -10px;
+    }
+    input {
+      font-size: 15px;
+      // margin-top: -9px;
+      // margin-left: -20px;
+    }
+  }
+  .marginright {
+    margin-right: 4px;
+    // flex:.5;
+    width: 100% !important;
+    input {
+      width: 6.7rem;
+      margin-right: 0rem;
+    }
+  }
+  .date_picker_margin {
+    // change
+    // margin-top: 18px;
+    margin-right: 0px;
+    margin-left: 0px !important;
+  }
+  .autocomplete_sec {
+    grid-template-columns: 35% 55% 10%;
+    div {
+      input {
+        width: 90%;
+      }
+    }
+  }
+  .search_btn {
+    text-align: start !important;
+    margin-top: 1.8rem !important;
+    .search_img {
+      width: 2rem !important;
+    }
+  }
+
+  .search_cars_container {
+    width: 100%;
+    display: block;
+    margin: auto;
+    position: relative;
+    border-radius: 1rem;
+    border: 1px solid rgba(12, 12, 12, 0.667);
+    form {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 0rem 0rem 0.5rem 0.5rem;
+    }
+    div {
+      img {
+        width: 2rem;
+        height: auto;
+      }
+      label {
+        font-size: 15px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 766px) {
+  .category_section {
+    margin-left: 10px !important;
+    margin-top: 5px;
+  }
+  .dropdown_toggle {
+    width: 99%;
+  }
+  .picker_width {
+    // width: 24rem !important;
+    // display: flex;
+    margin-top: 0.4rem !important;
+    margin-left: 10px;
+    margin-right: 6px;
+    label {
+      font-size: 16px !important;
+      margin-top: 0px !important;
+    }
+    input {
+      position: absolute;
+      // left: -14px;
+      font-size: 13px;
+      // margin-top: -9px;
+      // margin-left: -10px;
+    }
+    img {
+      // margin-top: 1rem;
+      width: 3rem;
+    }
+    label {
+      font-size: 13px;
+      margin-top: -15px;
+    }
+    div {
+      .react-calendar-datetime-picker .calender-modal {
+        bottom: 0px;
+      }
+      input {
+        height: 1.9rem !important;
+      }
+    }
+  }
+  .display_time {
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .search_btn {
+    // background: yellow;
+    // padding: 0.5rem;
+    // border-radius: 20%;
+    // box-shadow: 3px 3px #888888;
+    // text-align: end !important;
+    text-align: center !important;
+    margin-top: 0.8rem !important;
+    margin-left: 1rem;
+    .search_img {
+      float: right;
+      margin-top: 0.5rem;
+      width: 2rem !important;
+      cursor: "pointer";
+    }
+  }
+  .grid_container {
+    display: contents;
+    grid-template-columns: 100% !important;
+    // margin: 0rem 0rem 0.7rem 0rem;
+  }
+  .add_filter_container {
+    margin: 0.5rem;
+    h5 {
+      width: auto;
+      margin-left: 1rem !important;
+    }
+    img {
+      margin-top: 1rem;
+    }
+  }
+  .search_cars_container {
+    width: 100%;
+    display: block;
+    margin: auto;
+    position: relative;
+    border-radius: 1rem;
+    border: 1px solid rgba(12, 12, 12, 0.667);
+    height: auto !important;
+    form {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 0rem 0rem 0.5rem 0.5rem;
+      div {
+        img {
+          width: 2rem;
+          height: auto;
+        }
+      }
+      label {
+        font-size: 13px;
+      }
+    }
+  }
+
+  .search_cars_containerresponsive {
+    width: 100%;
+    display: block;
+    margin: auto;
+    position: relative;
+    border-radius: 1rem;
+    border: 1px solid rgba(12, 12, 12, 0.667);
+    height: auto !important;
+    form {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 0rem 0rem 0.5rem 0.5rem;
+      div {
+        img {
+          width: 2rem;
+          height: auto;
+        }
+      }
+      label {
+        font-size: 13px;
+      }
+    }
+  }
+  .search_cars_containerFilter {
+    display: none;
+  }
+
+  .autocomplete_sec {
+    margin-top: 5px;
+    display: block;
+    width: -webkit-fill-available;
+    padding-top: 0.2rem;
+    padding-left: 0.4rem;
+
+    img {
+      float: right;
+      margin-top: 0.5rem;
+    }
+  }
+
+  .list_responcive {
+    // width: 100%;
+    margin: auto;
+    // display: contents ;
+  }
+
+  .marginright {
+    input {
+      // chnge
+      width: inherit;
+      margin-right: 0rem;
+    }
+  }
+  .date_picker_margin {
+    // margin-top: 34px;
+  }
+}

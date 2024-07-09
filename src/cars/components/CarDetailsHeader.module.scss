@@ -1,0 +1,269 @@
+.car_details_container {
+
+    position: relative;
+
+    div{
+        
+        height: 30rem; 
+    }
+
+    img {
+
+        width: 100%;
+
+        height: 30rem;
+
+    }
+
+    h1 {    
+
+        position: absolute;
+
+        top: 18rem;
+
+        left: 3.5rem;
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 1rem;
+        line-height: 1.5rem;
+        /* identical to box height */
+color: #fff100;
+
+        span {
+            img {
+
+                width: 10rem;
+    
+                height: auto;
+            }
+        }
+
+        small {
+
+            font-weight: normal;
+
+            font-size: 0.9rem;
+
+        }
+
+    }
+
+    nav {
+
+        ul {
+
+            padding: 0rem;
+
+            margin: 0rem;
+
+            display: inline-block;
+
+            li {
+
+                display: inline-block;
+
+
+                font-family: Lato;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 1rem;
+                line-height: 1.5rem;
+                /* identical to box height */
+
+                margin:  1rem;
+
+                color: #262626;
+
+                &:hover {
+
+                    border-bottom: 1px solid #000;
+
+                    margin: 0rem 1rem;
+
+                }
+
+            }
+
+        }
+
+    }
+
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+
+    .car_details_container {
+
+        position: relative;
+
+        div{
+        
+            height: 26rem; 
+        }
+
+        h1 {
+
+            position: absolute;
+
+            top: 11rem;
+
+        }
+
+        img {
+
+            width: 100%;
+
+            height: auto;
+
+        }
+        h2{
+
+            margin-left: 0px;
+            font-size: 40px !important;
+            
+        }
+        
+    }
+
+    nav {
+    
+        ul {
+
+            text-align: center;
+
+           // margin: 0.5rem;
+
+            display: flex;
+
+             margin-bottom: 2rem;
+
+
+        }
+
+    }
+
+}
+
+
+@media only screen and (max-width: 766px) {
+
+
+    .car_details_container {
+
+        position: relative;
+
+        div{
+        
+            height: 17rem;
+        }
+    
+        img {
+    
+            width: 100%;
+    
+            height: auto;
+    
+        }
+
+        h2{
+
+            margin-left: 0px;
+            padding: 0px;
+            font-size: 25px !important;
+            
+        }
+    
+        h1 {    
+    
+            position: absolute;
+    
+            top: 5rem;
+    
+            left: 3.5rem;
+    
+         
+            font-size: 1rem;
+            line-height: 1.5rem;
+            /* identical to box height */
+    color: #fff100;
+    
+            span {
+                img {
+    
+                    width: 7rem;
+        
+                    height: auto;
+                }
+            }
+    
+        }
+    
+        nav {
+    
+            ul {
+
+                text-align: center;
+
+               // margin: 0.5rem;
+
+                display: flex;
+
+                 margin-bottom: 2rem;
+    
+                li {
+    
+                    margin: 5px;
+                  
+                    &:hover {
+    
+                        border-bottom: 1px solid #000;
+    
+                        margin: 0rem 1rem;
+    
+                    }
+    
+                }
+    
+            }
+    
+        }
+
+
+    
+    }
+    
+.bookingTitle{
+     position: relative;
+     margin-left: 49px;
+     margin-right: 25px;
+     padding: 10px;
+     bottom: 95px!important;
+     background: #00000070;
+     color: #fff !important;
+     font-size: 20px !important;
+     line-height: inherit !important;
+    // padding-left: 28px;
+     font-weight: 700;
+     box-shadow: 0px 10px 20px #ebebeb47 !important;
+    
+ }
+
+}
+
+.bookingTitle{
+     position: relative;
+     margin-left: 49px;
+     margin-right: 25px;
+     padding: 10px;
+     bottom: 95px!important;
+     background: #00000070;
+     color: #fff !important;
+     font-size: 40px !important;
+     line-height: inherit !important;
+     padding-left: 28px;
+     font-weight: 700;
+     box-shadow: 0px 10px 20px #ebebeb47 !important;
+    
+ }

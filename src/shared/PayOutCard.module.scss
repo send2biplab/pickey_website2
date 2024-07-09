@@ -1,0 +1,180 @@
+
+.card_container{
+
+    // display: grid;
+
+    margin: 1rem;
+
+    .chckout_container{
+
+        display: grid !important;
+
+        grid-template-columns: 40% 60% !important;
+
+        // padding: 2rem !important;
+
+        .car_img{
+            width: 100%;
+
+            height: 60%;
+
+            margin:'auto';
+
+            border-radius: 1rem;
+
+        }
+
+        .border_bottom{
+
+            border-bottom: 1px solid #efefef;
+
+            height: 40px;
+           
+        }
+    }
+    .breakup_container{
+
+
+        padding: 1rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    margin: 1rem;
+    /* border: 1px solid gray; */
+    box-shadow: 1px 2px 10px 0px grey;
+
+        .content{
+
+            display: flex;
+
+         justify-content: space-between;
+
+         border-bottom: 1px solid #f0f0f0;
+
+        }
+
+
+        .font{
+
+            color: '#484848';
+
+            font-size: 14px;
+
+            font-family: sans-serif;
+
+            padding: 0.2rem;
+            font-weight: 600;
+        }
+        .font_data{
+            color: '#484848';
+
+            font-size: 14px;
+
+            font-family: sans-serif;
+
+            padding: 0.2rem;
+        }
+
+        .large_font{
+
+            color: '#484848';
+
+            font-size: 18px;
+
+            font-family: 'Lato';
+
+            padding: 0.2rem;
+        }
+    }
+
+    .btn{
+
+        // background: gold;
+
+        // padding: 0.2rem;
+
+        align-self: center;
+
+        // margin: 1rem;
+
+        width: 50%;
+
+        margin: auto;
+
+        text-align-last: center;
+        button{
+            background: yellow;
+            padding: 10px;
+            font-family: sans-serif;
+            font-weight: 600;
+            /* border: 1px solid black; */
+            border-radius: 5px;
+            box-shadow: 0px 3px 10px 0px #c1bebe;
+            font-size: 13px;
+        }
+        
+    }
+
+
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+
+
+    .card_container{
+
+        .chckout_container{
+
+            display: grid !important;
+
+            grid-template-columns: 100% !important;
+
+            .car_img{
+                width: 100%;
+    
+                height: 90%;
+    
+                margin-top: 0rem;
+    
+            }
+
+        }
+
+    }
+}
+
+
+@media only screen and (max-width: 766px) {
+    .border_bottom{
+        margin-bottom: 2rem;
+    }
+
+    .card_container{
+
+        .chckout_container{
+
+            display: grid !important;
+
+            grid-template-columns: 100% !important;
+
+            .car_img{
+                width: 18rem;
+    
+                height: 60%;
+    
+                margin-top: 1rem;
+    
+            }
+
+        }
+
+    }
+
+    .breakup_container{
+
+        margin: 0rem !important; 
+
+        margin-top: 1rem !important;
+        
+        margin-bottom: 1rem !important;
+    }
+}

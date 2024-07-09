@@ -1,0 +1,486 @@
+.row {
+  display: flex;
+  min-height: 22rem;
+  // align-items: center;
+
+  .text_container {
+    padding: 1rem;
+  }
+  .text {
+    font-style: normal;
+    padding-left: 12px !important;
+    text-align: left;
+    margin-top: 0rem;
+    font-size: 40px;
+    color: #000 !important;
+    font-family:sans-serif !important;
+    width: 50%;
+    line-height: 3.4rem;
+  }
+  .para_contain {
+    font-size: 16px;
+    line-height: 1.4rem;
+    text-align: left;
+    font-style: normal;
+    width: 45%;
+  }
+  .button_content {
+    margin: 0.5rem;
+    background-color: #f3d00e;
+    width: 30%;
+    padding: 1px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    h6 {
+      font-family: Poppins;
+      font-style: normal;
+      font-size: 14px;
+      text-align: center;
+    }
+  }
+}
+.MuiSvgIcon-root .MuiSvgIcon-fontSizeMedium .css-i4bv87-MuiSvgIcon-root{
+  cursor: pointer;
+  overflow: visible;
+  transform: translate(10px, 10px);
+  transition-duration: 10s;
+  transition-property: unset;
+}
+
+.image_conatiner {
+  width: 100%;
+  height: 20%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  img {
+    width: 100%;
+  }
+}
+.header_img {
+  h6 {
+    font-family: "Poppins";
+    font-size: 12px;
+    font-style: normal;
+    color: #000;
+    text-align: center;
+  }
+}
+.text_field {
+  width: 100%;
+  align-items: center;
+  margin: 10px 20px 10px 20px;
+  align-self: center;
+  text-align: center;
+  margin: auto;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  h1 {
+    font-family: "Poppins";
+    font-size: 24px;
+    font-style: normal;
+    color: #000;
+    text-align: center;
+  }
+  p {
+    font-family: "Poppins";
+    font-size: 14px;
+    font-style: normal;
+    color: #000;
+    text-align: left;
+    width: 78%;
+    /* align-self: center; */
+    margin-left: 12%;
+    margin-right: 12%;
+  }
+  .button {
+    background: #f3e000;
+    width: 12%;
+    padding: 1px;
+    margin: auto;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    .circle {
+      background-color: #fff;
+      width: 20%;
+      height: 25%;
+      border-radius: 50%;
+      align-items: center;
+    }
+    h6 {
+      font-style: normal;
+      font-family: "Poppins";
+      font-size: 13px;
+    }
+  }
+}
+.sharing_section {
+  width: 100%;
+  align-items: center;
+  align-self: center;
+  margin: auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  h1 {
+    font-style: normal;
+    font-family: "Poppins";
+    font-size: 25px;
+    line-height: 1.5rem;
+    text-align: center;
+    padding: 10px 0px 10px 0px;
+  }
+  .sharing_grid_view {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    align-items: center;
+  }
+  .grid_item {
+    padding: 5px;
+    .circle_border {
+      border: 1px solid #e3c30c;
+      padding: 5px;
+      border-radius: 100%;
+      width: 15%;
+      height: 50px;
+      text-align-last: center;
+      margin-bottom: 10px;
+    }
+    h1 {
+      text-align: left;
+      font-style: normal;
+      font-family: "Poppins";
+      font-size: 20px;
+      padding-bottom: 0rem;
+    }
+    p {
+      margin: 0rem;
+      font-family: "Poppins";
+      font-style: normal;
+      font-size: 13px !important;
+      font-weight: 400;
+      color: #000;
+      line-height: 1.2rem;
+    }
+  }
+}
+.discover_section {
+  margin: 2rem 1rem 2rem 1rem;
+  display: grid;
+  grid-template-columns: 40% 60%;
+
+  .discover_text_container {
+    padding-top: 8%;
+    align-self: flex-start;
+    h1 {
+      font-family: "Poppins";
+      font-style: normal;
+      color: #000;
+      font-size: 35px;
+      width: 75%;
+      line-height: 3rem;
+    }
+    p {
+      margin: 0rem;
+      font-family: "Poppins";
+      font-style: normal;
+      font-size: 15px;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+      width: 67%;
+      font-weight: 400;
+    }
+  }
+}
+.income_field {
+  margin: 2rem 1rem 2rem 1rem;
+  display: grid;
+  grid-template-columns: 40% 60%;
+  .income_content{
+    box-shadow: 2px 2px 10px 0px gray;
+    margin-top: 10px;
+    border-radius: 5px;
+    .header{
+      padding-left: 5px;
+      padding-top: 5px;
+      font-weight: 300;
+      font-family: sans-serif;
+      color: #baac03;
+      font-size: 20px;
+    }
+  }
+  h1 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+  }
+  p {
+    margin: 0px;
+    font-family: "Poppins";
+    font-style: normal;
+    font-size: 14px;
+  }
+}
+.download_image{
+  width: 20%;
+  height: 10%;
+  margin-left: 8px;
+}
+.infrastructure_section {
+  margin: 1rem 0.5rem 1rem 0.5rem;
+  align-items: center;
+  h1 {
+    margin: auto;
+    width: 50%;
+    text-align: center;
+    font-family: sans-serif;
+    font-style: normal;
+    font-size: 35px;
+    font-weight: 600;
+  }
+  .section_grid {
+    margin: 3rem;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    padding: 0px 30px 0px 30px;
+  }
+  .section_container {
+    padding: 10px;
+    width: 90%;
+    box-shadow: 2px 5px 10px 0px gray;
+    border-radius: 4px;
+    text-align-last: center;
+    img {
+      width: 25%;
+      margin: 10px;
+      align-items: center;
+    }
+    .section_txt {
+      font-family: sans-serif;
+      font-style: normal;
+      font-size: 15px;
+      text-align: center;
+      margin-bottom: 10px;
+      font-weight: 600;
+      margin: 0px;
+      width: 100%;
+      align-items: center;
+    }
+    p {
+      // margin: 0px;
+      font-family: sans-serif;
+      font-style: normal;
+      font-size: 12px;
+      text-align: center;
+      width: 100%;
+      padding: 10px 0px;
+      margin: 0rem;
+    }
+  }
+}
+.query_box {
+  margin: auto;
+  background-color: #e3c30c;
+  // border-radius: 10px;
+  box-shadow: 4px gray;
+  padding: 10px;
+  width: 90%;
+  margin-bottom: 2rem;
+  text-align: center;
+  h6 {
+    font-family: "Poppins";
+    font-style: normal;
+    font-size: 14px;
+  }
+  .button {
+    align-self: center;
+    padding: 1px;
+    background: #fff;
+    border-radius: 10px;
+    width: 24%;
+    margin: auto;
+  }
+}
+
+.form_container {
+  margin: 2rem;
+  display: "block";
+
+  form {
+    margin: auto;
+    width: 80%;
+    border: 0.2px solid rgb(241, 238, 11);
+    border-radius: 1rem;
+    padding: 2rem;
+    background: lightyellow;
+
+    .help_block {
+      color: gray;
+      font-size: 14px;
+      margin: 4px;
+    }
+  }
+
+  span {
+    font-size: 13px;
+    margin: 0.5rem;
+  }
+}
+.host_form_image {
+  margin: "0.5rem";
+  margin-left: "0.5rem";
+  img {
+    width: "20rem" !important;
+  }
+}
+@media only screen and (max-width: 766px) {
+  .row {
+    display: block;
+
+    .text_container {
+      padding: 0rem;
+      .text {
+        width: 90%;
+        line-height: 2rem;
+      }
+      .para_contain{
+        width: 90%;
+      }
+      .download_image{
+        width: 40%;
+        margin-left: 10px;
+      }
+    }
+    .para_contain {
+      font-size: 14px;
+      line-height: 1.2rem;
+      text-align: left;
+      font-style: normal;
+      width: 56%;
+    }
+    .button_content {
+      width: 50%;
+      h6 {
+        font-size: 12px;
+      }
+    }
+  }
+  .image_conatiner{
+    margin: 0rem;
+
+  }
+  .text_field{
+    p{
+      font-size: 13px;
+      width: 90%;
+      margin-left: 4%;
+    }
+    .button{
+      width: 40%;
+    }
+  }
+  .sharing_grid_view{
+    display: grid;
+    grid-template-columns: 100% !important;
+  }
+
+  .discover_section{
+    display: grid;
+    grid-template-columns: 100%;
+    img{
+      width: 100%;
+    }
+    .discover_text_container{
+      padding-top: 0%;
+      h1{
+        line-height: 2rem;
+        width: 100%;
+      }
+      p{
+        width: 100%;
+        padding-top: 0rem;
+      }
+    }
+  }
+  .income_field{
+    display: grid;
+    grid-template-columns: 100%;
+    margin: 0rem;
+    img{
+      width: 100%;
+    }
+  }
+
+  .infrastructure_section{
+    margin: 0rem;
+    h1{
+      width: 100%;
+    }
+    .section_grid{
+      grid-template-columns: 100%;
+      margin: 0rem;
+      padding: 0px 10px 0px 10px;
+    }
+    .section_container{
+      width: 100%;
+      margin: 0.5rem 0rem;
+
+      img{
+        width: 15% !important;
+      }
+      p{
+        // width: 100%;
+        text-align: justify;
+
+      }
+    }
+  }
+  .query_box{
+    .button{
+      width: 50%;
+    }
+  }
+  .form_container {
+    margin: 0rem;
+    margin-bottom: 0.5rem;
+
+    form {
+      width: 100%;
+
+      div {
+        min-width: -webkit-fill-available !important;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .text{
+    width: 100% !important; 
+  }
+  .button_content{
+    width: 45% !important;
+  }
+  .para_contain{
+    width: 90% !important;
+  }
+  .text_field{
+    .button{
+      width: 20% !important;
+    }
+  }
+  .circle_border{
+    width: 25% !important;
+  }
+  .discover_text_container{
+    padding-top: 4% !important;
+    padding-left: 10% !important;
+  }
+  .infrastructure_section h1{
+    width: 90% !important; 
+  }
+  .section_grid{
+    margin: 0.5rem 0rem !important;
+    padding: 0px !important;
+  }
+}

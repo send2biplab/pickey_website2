@@ -1,0 +1,484 @@
+.cardeatils_slider_img {
+  // width: 100%;
+  // height: 400px;
+  margin-left: 37px;
+  // width: 96%;
+  margin: auto;
+  max-height: 600px !important;
+}
+
+.container_align {
+  // padding-left: 2rem;
+  border-bottom: 0.5px solid #ecebe9;
+  margin-left: 2rem;
+  // display: grid;
+  // grid-template-columns: 60% 40%;
+}
+.cardetails_header {
+  // display: "grid" !important;
+  // grid-template-columns: "40% 30% 30%" !important;
+  // margin-left: 40 !important;
+  // margin-right: 11 !important;
+  display: flex;
+  align-items: center;
+  // margin-top: 2rem;
+}
+.cardetails_header h1 {
+  font-family: sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 38px;
+  width: 100%;
+}
+// .cardeatils_button{
+//   background: "yellow";
+//   margin-left: "1rem";
+//   padding: "0.5rem";
+//   border-radius : "5px";
+//   width:'45%';
+//   font-weight:'600'
+// }
+.description_container {
+  padding-left: 5px;
+}
+.tab_grid_view {
+  display: grid;
+  grid-template-columns: 60% 40%;
+}
+.card_view {
+  box-shadow: 2px 4px 10px 2px #b7b0b0;
+  margin: 13px;
+  border-radius: 8px;
+  padding: 10px;
+}
+.host_section {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  img {
+    border-radius: 50%;
+    width: 80% !important;
+    border: 1px solid rgb(158, 158, 3);
+  }
+}
+.review_section {
+  display: grid;
+  grid-template-columns: 15% 75%;
+  img {
+    border-radius: 50%;
+    width: 80% !important;
+    border: 1px solid rgb(158, 158, 3);
+  }
+  p {
+    font-size: 12px;
+    font-style: normal;
+  }
+  h4 {
+    font-size: 17px;
+  }
+}
+// .separator_view{
+//   border-top: 1px solid #f1f1f1;
+
+.separator_view {
+  border-top: 1px solid #d7d1d1;
+  margin-top: 8px;
+  padding: 5px;
+  // border-bottom: 1px solid #d7d1d1;
+}
+.separator_view h5 {
+  font-family: sans-serif;
+}
+.check_grid {
+  padding: 8px;
+  box-shadow: 1px 2px 10px 0px #bbbbbb;
+  margin-top: 5px;
+  border-radius: 5px;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  div {
+    text-align: left;
+  }
+  .separator {
+    border-right: 1px solid #aba9a9;
+    margin-right: 12px;
+  }
+  .check {
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 600;
+    margin: 6px 0px !important;
+    font-style: normal;
+  }
+}
+.check_time {
+  font-size: 16px;
+  font-family: sans-serif;
+  font-weight: 600;
+  padding-left: 2px;
+}
+.separator_grid {
+  padding: 8px;
+  box-shadow: 1px 2px 10px 0px #bbbbbb;
+  margin-top: 5px;
+  border-radius: 5px;
+  h6 {
+    margin: 5px;
+    font-family: sans-serif;
+    font-style: normal;
+    font-size: 16px;
+    text-align: left;
+  }
+}
+.separator_grid p {
+  margin: 6px;
+  font-style: normal;
+  font-size: 14px;
+  color: #716f6f;
+  font-family: sans-serif;
+}
+.favourite_box {
+  border: 1px solid gray;
+  display: flex;
+  padding: 5px;
+  align-items: center;
+  margin-top: 10px;
+  text-align: center;
+  width: 90%;
+  margin: auto;
+}
+.favourite_box svg {
+  margin-top: 0.2rem;
+}
+.cancellation_box {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  background: rgb(230, 240, 249);
+  padding-left: 15px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.separator_container {
+  display: grid;
+  grid-template-columns: 100%;
+  margin-top: 0.5rem;
+  // padding: 10px;
+}
+.description_row {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  border-bottom: 1px solid #ebe7e7;
+  padding: 4px;
+}
+.description_row h6 {
+  font-style: normal;
+  margin: 4px;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+.description_row {
+  .details {
+    font-style: normal;
+    margin: 4px;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: 100;
+    color: rgb(37, 37, 37);
+  }
+}
+.priceTag {
+  display: block;
+}
+.date_view {
+  display: grid;
+  margin-top: 0.5rem;
+  // text-align: center
+}
+.date_view label {
+  font-family: sans-serif;
+  font-size: 17px;
+}
+.date_view input {
+  border: 0.5px solid #d4d0d0 !important;
+  font-family: sans-serif;
+  font-size: 16px;
+  text-align: left !important;
+}
+.time_field_view {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  padding-top: 10px;
+}
+.time_field_view label {
+  font-family: sans-serif;
+  font-size: 17px;
+}
+.time_field_view {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  padding-top: 10px;
+}
+.time_field_view input {
+  width: 98%;
+  border: 0.5px solid #d4d0d0 !important;
+  font-family: sans-serif;
+  font-size: 16px;
+  text-align: left !important;
+}
+.note_box {
+  background-color: #f1f1f1;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  margin-top: 10px;
+}
+.note_box p {
+  margin: 0rem;
+  font-family: sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: gray;
+}
+.car_features_container {
+  h1 {
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1.9rem;
+    /* identical to box height */
+
+    margin: 0rem 0rem 0rem 3%;
+
+    color: #000000;
+  }
+  .bookingButton {
+    background-color: yellow !important;
+    padding-left: 22;
+    padding-right: 22;
+    font-size: 18;
+    padding-top: 5;
+    padding-bottom: 5;
+    border-radius: 10;
+  }
+
+  h2 {
+    width: 100%;
+
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    /* identical to box height */
+    margin: 0rem 0rem 0rem 3%;
+    color: #000000;
+  }
+
+  img {
+    width: 0.9rem;
+
+    height: auto;
+
+    margin: 0.3rem;
+  }
+
+  .book_btn {
+    width: 11rem;
+
+    height: auto;
+  }
+}
+
+.car_fetures_grid {
+  display: grid;
+
+  grid-template-columns: 25% 25% 25% 25%;
+
+  text-align: center;
+
+  margin-top: 1rem;
+}
+
+.tab_height {
+  height: 10rem !important;
+}
+
+.Header_img {
+  height: 400;
+  width: 97%;
+  margin-left: 30;
+  padding: 10;
+}
+
+.button {
+  background-color: "yellow";
+  padding-left: 22;
+  padding-right: 22;
+  font-size: 18;
+  padding-top: 5;
+  padding-bottom: 5;
+  border-radius: 10;
+}
+
+.MuiTabs-root {
+  div {
+    min-height: 10rem !important;
+  }
+}
+.footer_fixbtn {
+  display: none !important;
+}
+.tab_grid_content {
+  margin-left: 2rem;
+}
+// img.CarFeatures_Slider_img__1xDYj{
+//   height: 400px;
+//     width: 100%;
+// }
+.host_container {
+  align-items: flex-start;
+}
+.host_responsive_container {
+  display: none;
+}
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .tab_grid_view {
+    display: grid;
+    grid-template-columns: 100%;
+    .card_view {
+      margin: 0px 0px 30px 0px;
+    }
+  }
+}
+
+@media only screen and (max-width: 766px) {
+  .host_responsive_container {
+    display: block;
+    margin-bottom: 70px !important;
+    box-shadow: 2px 4px 10px 2px #b7b0b0;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: -3rem;
+  }
+  .host_container {
+    display: none;
+  }
+  .tab_grid_view {
+    display: grid;
+    grid-template-columns: 100%;
+  }
+  .tab_grid_content {
+    margin-left: 0rem;
+  }
+  .separator_container {
+    grid-template-columns: 100%;
+  }
+
+  .card_view {
+    margin-bottom: 18% !important;
+  }
+  // .card_view {
+  //   margin-bottom: 60px !important;
+  //   margin: 0px;
+  // }
+  .cardetails_header {
+    display: contents;
+    margin-top: 0rem;
+
+    h4 {
+      display: none;
+    }
+  }
+  .container_align {
+    padding-left: 0rem;
+  }
+  h1 {
+    font-size: 21px !important;
+    padding-top: 0.5rem;
+  }
+  h4 {
+    font-size: 19px;
+  }
+  .cardeatils_slider_img {
+    width: 100%;
+    // height: auto;
+    max-height: 300px !important;
+    // max-height: 400px;
+    margin-left: 0px;
+
+    // width: 96%;
+    // height: 400px;
+    // margin-left: 37px;
+  }
+  .priceTag {
+    display: none;
+  }
+  .car_fetures_grid {
+    // margin-left: 1rem;
+
+    // margin-right: 1rem;
+
+    display: grid;
+
+    // grid-template-columns: 40% 40% 40%;
+
+    justify-items: center;
+
+    margin-bottom: 2rem;
+  }
+
+  .bookingButton {
+    background-color: yellow;
+    padding-left: 22;
+    padding-right: 22;
+    font-size: 18;
+    padding-top: 5;
+    padding-bottom: 5;
+    border-radius: 10;
+  }
+  .Slider_img {
+    // height: 400;
+    width: "97%";
+    margin-left: 30;
+    padding: 10;
+  }
+  .cardata_footer {
+    // .footer_container{
+    display: none !important ;
+    // }
+  }
+  .footer_fixbtn {
+    background: #fff;
+    display: grid !important;
+    grid-template-columns: 50% 50%;
+    position: fixed;
+    bottom: 10px;
+    // right: 10px;
+    width: 95%;
+    /* background: aliceblue; */
+    box-shadow: 5px 0px 10px 0px grey;
+    border-radius: 5px;
+    margin-top: 1rem;
+    align-items: center;
+  }
+  .feedback {
+    background: #f7f701;
+    color: #070707;
+    padding: 10px 20px;
+    border-radius: 4px;
+    border-color: #46b8da;
+    // float: right;
+    margin: 4px;
+    width: 95%;
+  }
+  .cardeatils_button {
+    display: none !important;
+  }
+  .container_align {
+    margin-left: 0rem;
+  }
+}

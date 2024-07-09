@@ -1,0 +1,56 @@
+.feature_card {
+  // display: flex;
+  flex-direction: "row";
+  justify-content: center;
+
+  align-items: center;
+
+  // margin: 1.5rem 3.5rem;
+
+  div {
+    img {
+      width: 2.5rem;
+
+      height: auto;
+
+      margin-right: 1rem;
+    }
+
+    span {
+      font-family: sans-serif;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 0.9rem;
+      line-height: 1.5rem;
+      text-align: center;
+      color: #8b8b8b;
+    }
+  }
+}
+.blank_review{
+  padding: 10px ;
+  text-align-last:center
+}
+
+@media only screen and (max-width: 766px) {
+  .feature_card {
+    margin: 0.5rem 0rem;
+
+    div {
+      img {
+        width: 1.5rem;
+
+        height: auto;
+
+        margin-right: 0rem;
+
+      }
+      span{
+        font-size: 0.8rem;
+      }
+    }
+  }
+  .blank_review img{
+    width: 80%;
+  }
+}

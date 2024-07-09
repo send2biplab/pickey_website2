@@ -1,0 +1,198 @@
+.nav_links_container {
+  position: relative;
+
+  margin: 1rem 0rem;
+
+  border-radius: 5px;
+
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+
+  .became_a_host_btn {
+    padding: 0.2rem;
+
+    margin: 0.5rem;
+
+    border: 1px solid #808080;
+  }
+  .navbutton_link{
+    display: flex;
+    align-items: center;
+    svg{
+      font-size: 18px;
+      color: gray;
+    }
+  }
+  .navbutton_link svg :hover{
+    color: black;
+  }
+  .navbutton_text{
+    font-size: 14px;
+    color: black;
+    font-family: sans-serif;
+    font-weight: 100;
+  }
+
+
+  .nav_ul_container {
+    position: absolute;
+
+    right: 0.1rem;
+
+    top: 0.1rem;
+
+    ul {
+      display: flex;
+      padding-top: 0.3rem;
+      li {
+        display: inline;
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: bold;
+        font-size: 1rem;
+        /* identical to box height */
+
+        margin: 0.5rem;
+
+        color: #000 !important;
+        margin-top: 0rem;
+        // margin-bottom: 0rem;
+        align-self: center;
+
+        input {
+          width: 13rem;
+
+          height: auto;
+
+          border: none;
+
+          outline: none;
+        }
+
+        img {
+          width: 1rem;
+
+          height: auto;
+        }
+      }
+    }
+
+    .user_profile {
+      width: 1.5rem;
+
+      height: auto;
+    }
+  }
+
+  .pickey {
+    width: 7rem !important;
+    height: 2.5rem !important;
+    border-radius: 3px;
+  }
+  .nav_ul_container li:hover{
+    color: #555555 !important;
+  }
+}
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .nav_links_container {
+    .tab_view{
+      display: contents !important;
+    }
+    .nav_ul_container {
+      // position: unset;
+      position: relative;
+      float: right;
+      // right: 0rem;
+      top: 0rem;
+      ul {
+        margin-top: 0rem !important;
+        display: flex;
+        margin-bottom: 0px;
+        align-items: center;
+      }
+    }
+    button{
+      display: none !important;
+    }
+  }
+  .navbar_responsive{
+    display: block !important;
+    flex-basis: auto !important; 
+    text-align-last: end !important;
+  }
+  .user_profile {
+    position: absolute;
+    top: 1.5rem !important;
+    margin-left: 0.5rem !important;
+  }
+
+}
+@media only screen and (max-width: 768px){
+  .nav_links_container {
+    .nav_ul_container {
+      ul{
+        display: block;
+      }
+      .user_profile {
+        top: 0.5rem !important;
+      }
+    }}
+}
+/* ipad Mini Portrait */
+@media only screen and (width:768px) and (resolution: 163dpi) {
+  .nav_ul_container {
+    ul{
+      display: flex !important;
+    }
+  }
+
+}
+@media only screen and (max-width: 770px) {
+  .nav_links_container {
+    .nav_ul_container {
+      position: unset;
+      position: relative;
+      .navbar-toggler .collapsed {
+        background-color: aqua !important ;
+      }
+      ul {
+        // display: contents;
+        padding-left: 0.5rem;
+        text-align: left;
+        // display: block;
+        li {
+          display: block;
+          margin: 0.5rem;
+        }
+      }
+      .user_profile {
+        position: absolute;
+
+        top: -0.8rem !important;
+
+        margin-left: -0.5rem;
+      }
+      .became_a_host_btn {
+        border: none;
+        margin: 0rem;
+        padding: 0rem;
+        padding-left: 0.5rem;
+      }
+    }
+    .navbar_responsive{
+      text-align: center;
+      // display: none !important;
+    }
+  }
+  .navbar-toggler-icon .navbar-light .navbar-toggler{
+    color: black !important
+  }
+  .nav_ul_container {
+
+    li:hover{
+
+      color: #555555 !important;
+    }
+
+  }
+}

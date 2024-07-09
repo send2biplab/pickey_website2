@@ -1,0 +1,37 @@
+.experience_carousel {
+
+    margin: 1rem 0rem;
+
+    display: flex !important;
+
+    flex-wrap: wrap;
+
+    /* margin */
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.experiences_heading_container {
+
+    padding-top: 0.1rem;
+
+    margin-top: 21rem;
+
+}
+
+
+@media only screen and (max-width: 767px) {
+
+
+    .experiences_heading_container {
+
+        margin-top: 27rem;
+
+        padding-top: 0.5rem;
+    
+    }
+    
+}

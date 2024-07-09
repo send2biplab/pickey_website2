@@ -1,0 +1,51 @@
+.profile_img {
+  width: 3rem;
+
+  height: 3rem;
+
+  margin: 0.5rem;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  border-radius: 50%;
+}
+.profile_imgCopy {
+  width: 30px !important;
+
+  height: 35px !important;
+
+  margin-top: -10px !important;
+  margin-left: 5px !important;
+  margin-right: 1px !important;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  border-radius: 13px !important;
+}
+.filter_profile_imgCopy{
+  width: 25px !important;
+
+  height: 25px !important;
+
+  margin-top: 0px !important;
+  margin-left: 5px !important;
+  margin-right: 1px !important;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  border-radius: 13px !important;
+}
+@media only screen and (max-width: 766px) {
+  .profile_imgCopy {
+    margin-left: 0px !important;
+  }
+  .filter_profile_imgCopy{
+    margin-left: 0px !important;
+  }
+}

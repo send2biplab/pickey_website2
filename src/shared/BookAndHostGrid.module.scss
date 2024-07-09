@@ -1,0 +1,109 @@
+.book_and_host_grid {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    margin: 1rem 10%;
+
+    div {
+
+        width: 50%;
+
+
+    }
+
+    img {
+
+        width: 13rem;
+
+        height: auto;
+
+        margin: 0rem 0rem 1rem 0rem;
+
+    }
+
+    h1 {
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 1.3rem;
+        line-height: 1.5rem;
+        /* identical to box height */
+
+
+        color: #262626;
+
+    }
+
+    p {
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 0.9rem;
+        line-height: 1.5rem;
+
+        margin-left: 0rem;
+        color: gray;
+
+    }
+
+    .book_img {
+
+        margin-left: 15%;
+
+    }
+
+
+}
+
+@media only screen and (max-width: 767px) {
+
+
+    .book_and_host_grid {
+
+        display: block;
+    
+        margin: 1rem;
+
+        text-align: center;
+    
+        div {
+    
+            width: 100%;
+
+            p{
+                text-align: justify;
+            }
+
+        }
+    
+        img {
+    
+            width: 8rem;
+    
+            height: auto;
+    
+            margin: auto;
+
+        }
+    
+        .book_a_car {
+    
+            margin-left: 0%;
+    
+        }
+    
+    
+    }
+    .book_img {
+
+        margin-left: 0% !important;
+
+    }
+    
+
+}
+

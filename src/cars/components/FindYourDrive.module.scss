@@ -1,0 +1,45 @@
+// Changes
+
+.container-xl, .container-lg, .container-md, .container-sm, .container {
+    max-width: 1150px;
+}
+
+.find_your_drive_container {
+
+    margin-top: 2rem;
+
+}
+
+.browse_car_img {
+
+    width: 100%;
+
+    height: "auto";
+
+    border-radius: 10px
+
+}
+
+
+@media only screen and (max-width: 766px) {
+
+    .find_your_drive_container {
+
+        margin-top: 1rem;
+
+    }   
+
+}
+
+.slick-slider.sleek_carouel.center.slick-initialized {
+
+    display: block !important;
+     margin-left: auto !important;
+     margin-right: auto !important;
+     width: 50% !important;
+}
+
+
+
+
+

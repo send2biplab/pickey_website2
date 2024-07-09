@@ -1,0 +1,127 @@
+.calendar h2 {
+  font-size: 18px !important;
+  margin: 0 !important;
+  color: black;
+  //   margin-left: 5px !important;
+}
+.spinner_div {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin-top: 12rem !important;
+}
+.gifImage {
+  height: 200px !important;
+}
+// .calendar {
+//   .fc .fc-button {
+//     //   border-bottom-left-radius: 0;
+//     //   border-top-left-radius: 0;
+//     //   margin-left: -1px;
+//     //   margin-right: 5px !important;
+//     margin-top: 5px !important;
+//     margin-right: 5px !important;
+//   }
+//
+.calendar {
+  margin-top: 5px !important ;
+  margin-left: 5px !important;
+  margin-right: 5px !important;
+  //   background-color: antiquewhite !important;
+  //   height: 100% !important;
+}
+// .calendar {
+//   height: 599.37px;
+// }
+.calendar {
+  style {
+    height: 500px !important;
+  }
+}
+// .calendar .fc-button-group {
+//   margin-left: 5px !important;
+// }
+// .button.fc-prev-button.fc-button.fc-button-primary {
+//   margin-right: 10px !important;
+// }
+.container {
+  margin-top: 4rem !important;
+}
+
+p {
+  width: 95%;
+
+  height: auto;
+
+  margin: 1rem;
+
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5rem;
+
+  color: #262626;
+}
+
+h1 {
+  font-family: Lato;
+  font-style: italic;
+  font-weight: 500;
+}
+
+img {
+  // padding: 5px;
+  //   width: 25rem;
+  //width: 82%;
+}
+
+.about_us {
+  margin-top: 12rem;
+
+  text-align: center;
+}
+
+@media only screen and (max-width: 1023px) {
+  .img_position {
+    // margin: auto;
+
+    // width: 50%;
+
+    img {
+      // padding: 5px;
+      width: 20rem;
+    }
+  }
+
+  .about_us {
+    margin-top: 5rem;
+
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 766px) {
+  .img_position {
+    margin: auto;
+
+    width: 82%;
+
+    img {
+      // padding: 5px;
+      width: 18rem;
+      // margin-left: 8px !important
+    }
+  }
+
+  .about_us {
+    margin-top: 3rem;
+
+    text-align: center;
+  }
+}
+
+.displayCard {
+  display: contents;
+  
+}

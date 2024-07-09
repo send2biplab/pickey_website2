@@ -1,0 +1,74 @@
+.experience_card {
+
+    margin: 0.5rem;
+
+    .experience_big_img {
+
+        width: 13rem !important;
+
+        height: 13rem !important;
+
+        object-fit: cover;
+        object-position: top;
+        border-radius: 1rem;
+
+
+
+    }
+
+    div {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        .experience_small_img {
+
+            width: 1.5rem;
+    
+            height: auto;
+
+            margin: 0.5rem;
+    
+        }
+
+        h1 {
+
+            font-family: Lato;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 0.9rem;
+            line-height: 1rem;
+
+            color: #262626;
+
+            margin: 0;
+        }
+
+    }
+
+
+}
+
+@media only screen and (max-width: 767px) {
+
+    .experience_card {
+
+        margin: 0.5rem;
+    
+        .experience_big_img {
+    
+            width: 9rem !important;
+    
+            height: 7rem !important;
+    
+            border-radius: 1rem;
+    
+        }
+    
+    
+    }
+
+}

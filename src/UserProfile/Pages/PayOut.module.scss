@@ -1,0 +1,257 @@
+.payout_container {
+  button {
+    padding: 0.3rem 0.7rem;
+
+    outline: none;
+    border: none;
+    border-radius: 1rem;
+    color: #fff;
+  }
+  .spinner_div {
+    align-items: center !important;
+    display: flex;
+    justify-content: center !important;
+    margin-left: 350px !important;
+    // margin-top: 40px;
+  }
+  .gifImage {
+    height: 200px !important;
+    margin-top: 150px !important;
+  }
+  table {
+    margin: 1rem;
+
+    text-align: center;
+
+    tr {
+      button {
+        padding: 0.3rem 0.7rem;
+
+        outline: none;
+        border: none;
+        border-radius: 1rem;
+        color: #fff;
+      }
+
+      th {
+        padding: 1rem 3.5rem;
+
+        margin: 1rem;
+
+        font-family: Roboto;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 0.9rem;
+        line-height: 1rem;
+
+        color: #000000;
+      }
+
+      td {
+        padding: 1rem 3.5rem;
+
+        margin: 1rem;
+
+        font-family: Lato;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 0.8rem;
+        line-height: 1rem;
+
+        color: #1d1d1d;
+      }
+    }
+  }
+}
+.centerDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // display: flex;
+  // justify-content: center;
+  // align-items: center;
+}
+
+.wrequest {
+  .outline {
+    border: solid 1px gray;
+  }
+  input[type="submit"] {
+    background: yellow;
+
+    margin-left: 100px !important;
+    width: 10rem;
+  }
+
+  input[type="password"] {
+    width: 16rem;
+
+    border: none;
+  }
+}
+.inputField:focus {
+  outline: none;
+}
+.accout_settings_form {
+  // display: grid;
+
+  // grid-template-columns: 50% 50%;
+
+  margin-left: 0rem;
+
+  margin-top: 5rem !important;
+
+  flex-direction: row;
+  h2{
+    font-family: sans-serif;
+    font-size: 25px;
+    margin-bottom: 2rem;
+    font-weight: 600;
+  }
+
+  .password {
+    margin-top: 2rem;
+    margin-left: 0rem;
+    input{
+      border: 1px solid gray !important;
+      background: transparent !important;
+      font-family: sans-serif;
+      border-radius: 4px !important;
+    }
+  }
+
+  input[type="submit"] {
+    background: yellow;
+    // margin-left: 170px !important;
+    // width: 20rem;
+  }
+
+  input[type="password"] {
+    width: 16rem;
+
+    border: none;
+  }
+  input[type="text"] {
+    width: 16rem !important;
+
+    border: none !important;
+  }
+  label {
+    width: 9rem;
+  }
+
+  .outline {
+    border: solid 1px #d2d1d1;
+    border-radius: 4px;
+    input{
+      font-family: sans-serif;
+      padding-left: 10px;
+    }
+  }
+  .password_container{
+    display: flex;
+    // grid-template-columns: 40% 60%; 
+    margin-bottom: 20px;
+    label{
+          font-family: sans-serif;
+    }
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .payout_container {
+    button{
+      padding: 0.4rem;
+      font-size: 16px;
+    }
+    .spinner_div {
+      margin-left: 50px !important;
+      margin-top: 40px;
+    }
+    .gifImage {
+      height: 150px !important;
+      margin-top: 150px !important;
+    }
+    table {
+      margin: 1rem 0rem;
+
+      text-align: center;
+
+      tr {
+        button {
+          padding: 0.1rem 0.7rem;
+        }
+
+        th {
+          padding: 0.5rem 0.7rem;
+
+          margin: 0.5rem;
+        }
+
+        td {
+          padding: 0.5rem 0.7rem;
+
+          margin: 0.5rem;
+
+          font-size: 0.6rem;
+
+          
+        }
+      }
+    }
+  }
+
+  .outline {
+    border: solid 1px gray;
+    width: 100% !important;
+  }
+
+  .accout_settings_form {
+    margin-left: 0rem;
+
+    margin-top: 1rem !important;
+
+    .outline {
+      border: solid 1px gray;
+
+      display: flex;
+
+      width: 80%;
+
+      input {
+        width: 85%;
+      }
+    }
+  }
+  .password_container{
+    display: grid !important;
+    grid-template-columns: 100% !important ; 
+    margin-bottom: 20px;
+  }
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+  .accout_settings_form {
+    margin-left: 0rem;
+
+    margin-top: 1rem !important;
+
+    .outline {
+      border: solid 1px gray;
+
+      display: flex;
+
+      width: 80%;
+
+      input {
+        width: 85%;
+      }
+    }
+  }
+
+  //   input[type="submit"] {
+  //     background: yellow;
+  //     margin-left: 70px !important;
+  //     width: 10rem;
+  //   }
+}
