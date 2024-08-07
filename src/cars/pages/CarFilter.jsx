@@ -91,7 +91,7 @@ export default function CarFilter(props) {
   ];
   const { isLoaded } = useJsApiLoader({
     id: "google-map-script",
-    googleMapsApiKey: "AIzaSyBCszp5-Zs8ICl6hczTUjJ6CVbjwj581-Q",
+    googleMapsApiKey: ConfigFile.googleMapsApiKey,
   });
   const [searchprogress, setsearchprogress] = useState(false);
 

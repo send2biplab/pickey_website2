@@ -846,48 +846,9 @@ export default function BookingPage(props) {
 
     setNumberOfDaysMs(diffDuration);
 
-    //   var msDiff = new Date(newendDate).getTime() - new Date(newstartDate).getTime();    //Future date - current date
-    //   console.log("bpppp...", msDiff);
-    //   var daysTill = Math.floor(msDiff / (1000 * 60 * 60 * 24));
-
-    //  console.log("bpppp...", daysTill);
-
-    //   console.log("newendDate...", newendDate);
-    //   const diffInMs = new Date(newendDate) - new Date(newstartDate);
-    //   const newdiffInDays = diffInMs / (1000 * 60 * 60 * 24);
-    //   console.log("newdiffInDays...", newdiffInDays);
-
-    //   const diffTime = new Date(stdate) - new Date(enddate);
-    //   const newdiffInTime= diffTime / (1000 * 60 * 60);
-    //   console.log("newdiffInDays...", newdiffInTime);
-
     setNumberOfDays(diffDuration);
 
-    //   console.log("newstartDate..bpp.", date);
-    //   console.log("newstartDate.2.bpp.", startDate);
-    //   console.log("newstartDate.2322323.bpp. h:mm aa", moment(endDate).format("HH:mm"));
-    //   console.log("newstartDate.2322323.bpp. h:mm aa", moment(startDate).format("HH:mm"));
-    //   console.log("newstartDate.3.bpp.", endDate);
-
-    //   const stdate= moment(startDate).format("HH:mm");
-    //   const enddate= moment(endDate).format("HH:mm");
-
-    //   const timeAndDate = moment(date.from + ' ' + stdate);
-
-    //  /// {"hour": 15, "minute": 32}
-    //  console.log("========33232323--.", timeAndDate);
-
-    //   const newstartDate = moment(date.from).format();
-    //   const newendDate = moment(date.to).format();
-
-    //  // const newendDate = moment(date.to).format(moment(endDate).format("HH:mm"));
-    //   console.log("newstartDate...", newstartDate);
-    //   console.log("newendDate...", newendDate);
-    //   const diffInMs = new Date(newendDate) - new Date(newstartDate);
-    //   const newdiffInDays = diffInMs / (1000 * 60 * 60 * 24);
-    //   console.log("newdiffInDays...", newdiffInDays);
-
-    //    setNumberOfDays(newdiffInDays);
+    
   };
 
   const changeSelect = (cose, index) => {
@@ -1130,7 +1091,7 @@ export default function BookingPage(props) {
                         <SpaceBetween>
                           <div>
                             {" "}
-                            <SmallHeading small_heading="Taxes (18%)" />{" "}
+                            <SmallHeading small_heading="Taxes " />{" "}
                           </div>
                           <div>
                             <SmallHeading
@@ -1143,7 +1104,7 @@ export default function BookingPage(props) {
                         <SpaceBetween>
                           <div>
                             {" "}
-                            <SmallHeading small_heading="Taxes (18%)" />{" "}
+                            <SmallHeading small_heading="Taxes " />{" "}
                           </div>
                           <div>
                             <SmallHeading

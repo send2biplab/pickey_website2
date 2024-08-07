@@ -36,6 +36,12 @@ export default function CarDetails(props) {
   const userProfile = localStorage.getItem("profileData");
   const getuserProfile = JSON.parse(userProfile);
 
+
+  const { isLoaded } = useJsApiLoader({
+    id: 'google-map-script',
+    googleMapsApiKey: ConfigFile.googleMapsApiKey
+  })
+
   const date123 = new Date();
   const defaultDateFormat = date123.toISOString();
   const getdateofBith1 = getuserProfile?.dateOfBirth || defaultDateFormat;
@@ -181,6 +187,8 @@ export default function CarDetails(props) {
                     lng: resJson.data[0].location.coordinates[1],
                   };
                   setLoaction(lacation);
+
+                  console.log("999----------------",lacation)
                 }
                 if (type === "home") {
                   setDetails(resJson.data[0]);
@@ -194,13 +202,13 @@ export default function CarDetails(props) {
                   setLoaction(lacation);
                 }
                 if (type === "EXP") {
-                  setDetails(resJson.data);
+                  setDetails(resJson.data[0]);
                   setReview(resJson.reviews ? resJson.reviews : []);
                  
-                  setUploadImage(resJson.data.uploadedImage);
+                  setUploadImage(resJson.data[0].uploadedImage);
                   let lacation = {
-                    lat: resJson.data.location.coordinates[0],
-                    lng: resJson.data.location.coordinates[1],
+                    lat: resJson.data[0]?.location?.coordinates[0],
+                    lng: resJson.data[0]?.location?.coordinates[1],
                   };
                   setLoaction(lacation);
                 }
@@ -549,10 +557,10 @@ export default function CarDetails(props) {
             <SearchNavigation profileData={getuserProfile} />
             <div>
               <Slider {...settings}>
-                {uploadImage.map((item, index) => (
+                {uploadImage?.map((item, index) => (
                   <div key={index}>
                     <img
-                      src={ConfigFile.BaseUrl + item.path}
+                      src={ConfigFile.BaseUrl + item?.path}
                       // Changes
                       className={car_features_classes.cardeatils_slider_img}
                       alt="search cars "
@@ -575,8 +583,8 @@ export default function CarDetails(props) {
                           fontFamily: "sans-serif",
                         }}
                       >
-                        {details.currency.icon}
-                        {details.perhour}/Hour
+                        {details?.currency?.icon}
+                        {details?.perhour}/Hour
                       </h4>
                     ) : (
                       <h4
@@ -588,8 +596,8 @@ export default function CarDetails(props) {
                           fontFamily: "sans-serif",
                         }}
                       >
-                        {details.currency.icon}
-                        {details.price_perday}/Day
+                        {details?.currency?.icon}
+                        {details?.price_perday}/Day
                       </h4>
                     )}
                   </div>
@@ -732,7 +740,7 @@ export default function CarDetails(props) {
                               >
                                 <h6>Pet Charge</h6>
                                 <h6 className={car_features_classes.details}>
-                                  {details.currency.icon}
+                                  {details.currency?.icon}
                                   {details.petAmount}
                                 </h6>
                               </div>
@@ -789,13 +797,24 @@ export default function CarDetails(props) {
                               <div
                                 className={car_features_classes.review_section}
                               >
+                                {details.hostdata.hostProfile?
+                                
                                 <img
                                   src={
                                     ConfigFile.BaseUrl +
-                                    details.hostdata.hostProfile.path
+                                    details.hostdata.hostProfile?.path
                                   }
                                   alt="host"
+                                />:
+                                  <img
+                                  src={"https://webservice.pickeyapp.com/uploads/noimage.png"}
+                                 
+                                  alt="host"
                                 />
+                              }
+                              
+
+
                                 <div className="align-self-center">
                                   <h4
                                     style={{
@@ -992,13 +1011,21 @@ export default function CarDetails(props) {
                               <div
                                 className={car_features_classes.review_section}
                               >
+                                {details.hostdata.hostProfile?
+                                
                                 <img
                                   src={
                                     ConfigFile.BaseUrl +
-                                    details.hostdata.hostProfile.path
+                                    details.hostdata.hostProfile?.path
                                   }
                                   alt="host"
+                                />:
+                                  <img
+                                  src={"https://webservice.pickeyapp.com/uploads/noimage.png"}
+                                 
+                                  alt="host"
                                 />
+                              }
                                 <div className="align-self-center">
                                   <h4>
                                     {details.hostdata.hostfirstname}{" "}
@@ -1131,7 +1158,7 @@ export default function CarDetails(props) {
                             >
                               <div>
                                 <img
-                                  src={ConfigFile.BaseUrl + item.icon.path}
+                                  src={ConfigFile.BaseUrl + item?.icon?.path}
                                   alt=""
                                 />
                               </div>
@@ -1196,7 +1223,7 @@ export default function CarDetails(props) {
                               }}
                             >
                               <img
-                                src={ConfigFile.BaseUrl + item.profilePic.path}
+                                src={ConfigFile.BaseUrl + item.profilePic?.path}
                                 // src={item.user_img}
                                 style={{
                                   height: 40,
@@ -1313,19 +1340,25 @@ export default function CarDetails(props) {
                           marginBottom: 40,
                         }}
                       >
+
+                        
                         <GoogleMap
-                          mapContainerStyle={containerStyle}
-                          zoom={10}
-                          center={location}
+                        mapContainerStyle={containerStyle}
+                        zoom={10}
+                        center={location}
                         >
-                          <Marker
-                            position={location}
-                            icon={{
-                              url: ConfigFile.LocalUrl + "favicon.png",
-                              scale: 0.5,
-                            }}
-                          />
-                        </GoogleMap>
+                        <Marker
+                          position={location}
+                          icon={{
+                            url: ConfigFile.LocalUrl + "favicon.png",
+                            scale: 0.5,
+                          }}
+                        />
+                      </GoogleMap>
+                      
+                      
+                    
+                      
                       </div>
                     )}
                   </div>
@@ -1555,12 +1588,21 @@ export default function CarDetails(props) {
                     Hosted By
                   </h5>
                   <div className={car_features_classes.review_section}>
-                    <img
-                      src={
-                        ConfigFile.BaseUrl + details.hostdata.hostProfile.path
-                      }
-                      alt="host"
-                    />
+                  {details.hostdata.hostProfile?
+                                
+                                <img
+                                  src={
+                                    ConfigFile.BaseUrl +
+                                    details.hostdata.hostProfile?.path
+                                  }
+                                  alt="host"
+                                />:
+                                  <img
+                                  src={"https://webservice.pickeyapp.com/uploads/noimage.png"}
+                                 
+                                  alt="host"
+                                />
+                              }
                     <div className="align-self-center">
                       <h4 style={{ fontSize: "20px", fontWeight: "600" }}>
                         {details.hostdata.hostfirstname}{" "}
@@ -1603,12 +1645,12 @@ export default function CarDetails(props) {
               <div style={{ width: "50%", textAlign: "center" }}>
                 {details.cat_type === "EXP" ? (
                   <h4 style={{ width: "100%", marginTop: 10, marginLeft: 10 }}>
-                    {details.currency.icon}
+                    {details.currency?.icon}
                     {details.perhour}/Hour
                   </h4>
                 ) : (
                   <h4 style={{ width: "100%", marginTop: 10, marginLeft: 10 }}>
-                    {details.currency.icon}
+                    {details.currency?.icon}
                     {details.price_perday}/Day
                   </h4>
                 )}

@@ -62,7 +62,7 @@ export default function Orderdetails(props) {
     receipt_url,
   } = getorderData;
 
-  console.log("orderDataBBBBABAB", JSON.stringify(orderData));
+ // console.log("orderDataBBBBABAB", JSON.stringify(orderData));
   const presentDate = new Date();
   const createdDate = orderData?.[0]?.orderDetails?.startDate || false;
   const dateTimeAgo = moment(new Date(createdDate)).fromNow();
@@ -325,10 +325,10 @@ export default function Orderdetails(props) {
                     </h6>
                     <h6 className={orderdetails_classes.text_view}>
                       {currency.icon}
-                      {orderData[2].hostPayment.delivery  == null ? 
+                      {orderData[0].orderDetails.deposit  == null ? 
                       0
                       :
-                      orderData[2].hostPayment.delivery
+                      orderData[0].orderDetails.deposit
                       }
                    
                     </h6>

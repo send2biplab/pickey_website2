@@ -12,7 +12,7 @@ import Popup from "reactjs-popup";
 import "reactjs-popup/dist/index.css";
 import { Link } from "react-router-dom";
 import moment from "moment";
-import DtPicker from "react-calendar-datetime-picker";
+
 import Skeleton, { SkeletonTheme } from "react-loading-skeleton";
 import car_features_classes from "../cars/components/CarFeatures.module.scss";
 import "./range_datepicker.css";
@@ -20,24 +20,20 @@ import ErrorIcon from "@mui/icons-material/Error";
 import { useHistory } from "react-router-dom";
 import "react-date-range/dist/styles.css";
 import "react-date-range/dist/theme/default.css";
-import DatePicker from "react-datepicker";
+
 import ThumbUpAltIcon from "@mui/icons-material/ThumbUpAlt";
 import ThumbDownAltIcon from "@mui/icons-material/ThumbDownAlt";
 import swal from "sweetalert";
-//import { setMinutes, setHours } from "date-fns";
-// import 'react-datepicker/dist/react-datepicker.css';
-// import 'bootstrap/dist/css/bootstrap.min.css';
-//import { getDurationTime } from "../service/MainFunction";
+
 export default function BookingPage(props) {
   const Bookingdate = JSON.parse(
     window.sessionStorage.getItem("SetBookingData")
   );
-  console.log("Bookingdate", JSON.stringify(Bookingdate));
+ // console.log("Bookingdate", JSON.stringify(Bookingdate));
   const [startDate, setStartDate] = useState(
     Bookingdate ? Bookingdate.date.from : null
   );
-  console.log("startDateVal", startDate);
-  // startDate.setMonth(getMonth()-1);
+
   const [endDate, setEndDate] = useState(
     Bookingdate ? Bookingdate.date.to : null
   );
@@ -48,7 +44,7 @@ export default function BookingPage(props) {
   };
   const stdate = moment(strtdate).format("MMMM Do YYYY");
   const dateformat = moment(strtdate).format("DD-MM-YYYY");
-  console.log("dateformat", dateformat);
+  //console.log("dateformat", dateformat);
   const endate = {
     year: moment(endDate).toDate().getFullYear(),
     month: moment(endDate).toDate().getMonth() - 1,
@@ -68,10 +64,10 @@ export default function BookingPage(props) {
     .diff(moment(edf, "DD-MM-YYYY hh:mm a").utcOffset(0, false), "seconds");
   // console.log('TotalSeconds1', TotalSeconds1);
   let hours12 = Math.floor(TotalSeconds1 / 3600);
-  console.log("hours12", hours12);
+  //console.log("hours12", hours12);
   const [cancel, setCancel] = useState(hours12);
   const [pallData, setAllData] = useState(0);
-  console.log("pallData", JSON.stringify(pallData));
+ // console.log("pallData", JSON.stringify(pallData));
   const history = useHistory();
   const productId = localStorage.getItem("productId");
   const { dateOfBirth } = JSON.parse(localStorage.getItem("profileData"));
@@ -80,19 +76,15 @@ export default function BookingPage(props) {
   const [loader, setLoader] = useState(false);
   const date123 = new Date();
   const defaultDateFormat = date123.toISOString();
-  console.log("defaultDateFormat", defaultDateFormat);
   const birth = getuserProfile?.dateOfBirth || defaultDateFormat;
-  console.log("birthgsgshshsj", birth);
-  // const [startDate, setStartDate] = useState(new Date());
-  // const [endDate, setEndDate] = useState(new Date());
-  // const stdate = moment(startDate).format("HH:mm").split(":");
   const newStTime = stdate[0] + "." + stdate[1];
   const strtnumber = moment(newStTime, ["HH.mm"]).format("hh:mm a");
-  // const enddate = moment(endDate).format("HH:mm").split(":");
   const newEdTime = enddate[0] + "." + enddate[1];
   const endnumber = moment(newEdTime, ["HH.mm"]).format("hh:mm a");
-  //const serviceType = localStorage.getItem("bookingDetails");
-  //const { service_name ,trip } = JSON.parse(serviceType).bookingDetails;
+
+  const [perFeesUserCon, setPerUserCon] = useState(true);
+  const [insuranceUserCon, setInsuranceUserCon] = useState(true);
+
   const {
     service_name,
     endDate: oldEnddate,
@@ -112,22 +104,23 @@ export default function BookingPage(props) {
     cleaningAmount,
   } = pallData;
   const [taxValue, setTaxValue] = useState(0);
-  console.log("taxValue", taxValue);
+  //console.log("taxValue", taxValue);
   const [blockDays, setBlockDays] = useState(0);
-  const pathname = window.location.pathname;
-  const [productData, setProductData] = useState([]);
+  //const pathname = window.location.pathname;
+  //const [productData, setProductData] = useState([]);
   const [status, setStatus] = useState(false);
   const [days, setNumberOfDays] = useState(0);
   const [daysMs, setNumberOfDaysMs] = useState(0);
   const [indexx, setIndexs] = useState(0);
   const [selectCost, setCost] = useState(0);
-  console.log("selectCost", selectCost);
-  const [perDayPrice, setPerDayPrice] = useState(0);
-  const [daysValue, setDaysValue] = useState(0);
+  //console.log("selectCost", selectCost);
+  //const [perDayPrice, setPerDayPrice] = useState(0);
+  //const [daysValue, setDaysValue] = useState(0);
 
   const [detailsBill, setBillDetails] = useState({
     tripCost: 0,
     tax: 0,
+    taxPersentage:0,
     serviceFee: 0,
     securityDeposite: 0,
     totalPrice: 0,
@@ -135,6 +128,7 @@ export default function BookingPage(props) {
     youngDriverFee: 0,
     homeClening: 0,
     petFee: 0,
+    bookingDays:0,
     totalDays: 0,
     noOfDaysBooking: 0,
     TotalBill: 0,
@@ -148,36 +142,40 @@ export default function BookingPage(props) {
     startTime: strtnumber,
     endTime: endnumber,
   });
- // console.log("detailsBill", JSON.stringify(detailsBill));
+
   const token = localStorage.getItem("Authorization");
   let userId = localStorage.getItem("useid");
-  let detailsPageData = localStorage.getItem("bookingDetails");
-  // let getdetailsPageData = JSON.parse(detailsPageData);
-  // console.log("getdetailsPageData", getdetailsPageData);
-  //const isAuthenticated = localStorage.getItem("isAuthenticated");
-  ///console.log("======3333333===",olddate,startdate)
+  //let detailsPageData = localStorage.getItem("bookingDetails");
+  
   // const defaultValue = {
-  //   from: '',
-  //   to: '',
+  //   from: oldStartdate,
+  //   to: oldEnddate,
   // };
-  const defaultValue = {
-    from: oldStartdate,
-    to: oldEnddate,
-  };
-  // const defaultStart = defaultValue.from;
-  // const defaultEnd = defaultValue.to;
+
   const defaultStart = startDate;
   const defaultEnd = endDate;
-  console.log("defaultStart", defaultStart);
-  console.log("defaultEnd", defaultEnd);
-  // const gghssghhgas = new Date(newDifferenrStart);
-  const [date, setDate] = useState(defaultValue);
-  console.log("date", date);
-  const minDate = {
-    year: moment().toDate().getFullYear(),
-    month: moment().toDate().getMonth() + 1,
-    day: moment().toDate().getDate(),
-  };
+
+  //const [date, setDate] = useState(defaultValue);
+  //console.log("date", date);
+  // const minDate = {
+  //   year: moment().toDate().getFullYear(),
+  //   month: moment().toDate().getMonth() + 1,
+  //   day: moment().toDate().getDate(),
+  // };
+
+  const checkHandler = () => {
+    setPerUserCon(!perFeesUserCon)
+   
+  }
+
+  const checkInsurance = () => {
+    setInsuranceUserCon(!insuranceUserCon)
+   
+  }
+
+  
+
+
   const OnBookingConfirm = () => {
     if (days === 0) {
       swal({
@@ -197,50 +195,55 @@ export default function BookingPage(props) {
           perDayPrice: price_perday ? price_perday : perhour,
           startDate: detailsBill.newstartDate,
           endDate: detailsBill.newendDate,
-          homeClening: detailsBill.cleaningAmount
-            ? detailsBill.cleaningAmount
-            : 0,
-          petFee: detailsBill.petFee ? detailsBill.petFee : 0,
+         // homeClening: detailsBill.cleaningAmount
+           // ? detailsBill.cleaningAmount
+          //  : 0,
+         // petFee: detailsBill.petFee ? detailsBill.petFee : 0,
           startTime: Bookingdate.start_time,
           endTime: Bookingdate.end_time,
+          taxpercentage:detailsBill.taxPersentage
         },
       };
       let adminData = {
         adminPayment: {
-          Tax: detailsBill.tax,
           serviceFee: detailsBill.serviceFee,
-          adminPay: (detailsBill.tripCost * 5) / 100,
+          adminPay: (detailsBill.tripCost * 10) / 100,
         },
       };
       let hostData = {
         hostPayment: {
-          hostPay: (detailsBill.tripCost * 95) / 100,
-          insurence: detailsBill.insurence,
+          hostPay: (detailsBill.tripCost * 90) / 100,
+          insurence: Number(detailsBill.insurence* detailsBill.bookingDays),
+          Tax: detailsBill.tax,
           delivery: parseInt(selectCost),
           youngDriver: detailsBill.youngDriverFee,
-          petFee: detailsBill.petFee,
+          petFee: Number(detailsBill.petFee*detailsBill.bookingDays),
           totalHostPay:
-            (detailsBill.tripCost * 95) / 100 +
-            detailsBill.insurence +
-            parseInt(selectCost) +
-            detailsBill.youngDriverFee,
+            Number((detailsBill.tripCost * 90) / 100 )+
+            Number(detailsBill.insurence*detailsBill.bookingDays) +
+            Number(detailsBill.petFee*detailsBill.bookingDays) +
+            Number(detailsBill.tax) +
+            Number(detailsBill.youngDriverFee),
+          petConfirmation:perFeesUserCon,
+          insuranceConfirmation:insuranceUserCon,
         },
       };
       let hostHomeData = {
         hostPayment: {
-          hostPay: (detailsBill.tripCost * 95) / 100,
+          hostPay: (detailsBill.tripCost * 90) / 100,
           homeCleaning: detailsBill.homeClening,
           petFee: detailsBill.petFee,
           totalHostPay:
-            (detailsBill.tripCost * 95) / 100 +
+            (detailsBill.tripCost * 90) / 100 +
             detailsBill.homeClening +
             detailsBill.petFee,
         },
       };
+
       let hostExpData = {
         hostPayment: {
-          hostPay: (detailsBill.tripCost * 95) / 100,
-          totalHostPay: (detailsBill.tripCost * 95) / 100,
+          hostPay: (detailsBill.tripCost * 90) / 100,
+          totalHostPay: (detailsBill.tripCost * 90) / 100,
         },
       };
       let uploadedImage1 = {
@@ -265,16 +268,20 @@ export default function BookingPage(props) {
       orderExpData.push(hostExpData);
       orderExpData.push(uploadedImage1);
       //// console.log("========orderData=====",orderData)
-      const adminCommission = (detailsBill.tripCost * 43) / 100;
+      const adminCommission = Number(detailsBill.serviceFee)+ Number((detailsBill.tripCost * 10) / 100);
       const totalExpHostPay = (detailsBill.tripCost * 95) / 100;
+
       const totalHostPay =
-        (detailsBill.tripCost * 95) / 100 +
-        Number(detailsBill.insurence) +
+        (detailsBill.tripCost * 90) / 100 +
+             Number(detailsBill.tax)+
+            Number(detailsBill.insurence*detailsBill.bookingDays) +
+            Number(detailsBill.petFee*detailsBill.bookingDays) +
         detailsBill.youngDriverFee;
       const totalHomeHostPay =
-        (detailsBill.tripCost * 95) / 100 +
+        (detailsBill.tripCost * 90) / 100 +
        Number(detailsBill.homeClening)  +
-        Number(detailsBill.petFee);
+       Number(detailsBill.petFee*detailsBill.bookingDays);
+
       let url = [];
       let admin = 0;
       let host = 0;
@@ -347,6 +354,7 @@ export default function BookingPage(props) {
         });
     }
   };
+
   useEffect(() => {
     async function fetchMyAPI() {
 
@@ -363,10 +371,11 @@ export default function BookingPage(props) {
           .then((response) => response.json())
           .then((resJson) => {
             console.log("resJsonDattaa", JSON.stringify(resJson));
+
             if (service_name === "car") {
               const picklocation =
                 resJson?.data?.[0]?.picupLocation?.[0].cost || 0;
-              console.log("picklocation", picklocation);
+            
               const newDifferenrStart =
                 defaultStart.year +
                 "/" +
@@ -397,37 +406,53 @@ export default function BookingPage(props) {
               const diffDuration = moment.duration(diff);
               const diffInMs = new Date(date2) - new Date(date1);
               const diffInDays = diffInMs / (1000 * 60 * 60 * 24);
-              console.log(
-                "Total Duration in millis:",
-                diffDuration.asMilliseconds()
-              );
-              console.log("Days:", diffDuration.days());
-              console.log("Hours:", diffDuration.hours());
-              console.log("Minutes:", diffDuration.minutes());
+          
+
               var ordercost = 0;
               const ordercosttime =
                 diffDuration.hours() !== 0 || diffDuration.minutes() !== 0
                   ? 1
                   : 0;
               const orderPrice = diffDuration.days() + ordercosttime;
+
+              console.log("ubk---1--------",diffInDays);
+              console.log("ubk---2--------",orderPrice);
+
+
+
               ordercost = orderPrice * resJson.data[0].price_perday;
               // }
               let youngDriverCost = 0;
-              if (getAge(birth) < 18 || getAge(birth) <= 25) {
-                youngDriverCost = (ordercost / 100) * 10;
-              } else {
+              if(getAge(birth)!==0)
+              {
+                if (getAge(birth) < 18 || getAge(birth) <= 25) {
+                  youngDriverCost = (ordercost / 100) * 10;
+                } else {
+                  youngDriverCost = 0;
+                }
+  
+              }
+              else{
                 youngDriverCost = 0;
               }
+            
+
+           
               const instt = resJson.data[0].insuranceAmount
                 ? resJson.data[0].insuranceAmount
                 : 0;
+
+
               const cleaning = resJson.data[0].cleaningAmount
                 ? resJson.data[0].cleaningAmount
                 : 0;
-              const cpettt = resJson.data[0].petAllowance
-                ? resJson.data[0].petAllowance
+              
+              const petfees = resJson.data[0].petFee=="yes" 
+                ? resJson.data[0].petAmount
                 : 0;
-              const deposittt = ordercost * 2;
+
+
+              const deposittt = ordercost * 1;
               changeSelect(
                 resJson.data[0].picupLocation
                   ? resJson.data[0].picupLocation[0].cost
@@ -436,14 +461,14 @@ export default function BookingPage(props) {
               );
               const totalBill =
                  Number(ordercost) +
-                 Number(instt) +
+                 Number(instt*orderPrice) +
                  Number(deposittt) +
                  Number(cleaning) +
-                 Number(cpettt) +
+                 Number(petfees*orderPrice) +
                  Number(youngDriverCost) +
                 (ordercost * Number(resJson.data[0].tax)) / 100 +
                 (ordercost * 20) / 100;
-             // console.log("totalBill", totalBill);
+             console.log("totalBill", totalBill);
               setBillDetails({
                 ...detailsBill,
                 tripCost: ordercost,
@@ -451,6 +476,7 @@ export default function BookingPage(props) {
                 securityDeposite: deposittt,
                 youngDriverFee: youngDriverCost,
                 tax: (ordercost * Number(resJson.data[0].tax)) / 100,
+                taxPersentage:resJson.data[0].tax,
                 serviceFee: (ordercost * 20) / 100,
                 TotalBill: totalBill,
                 perDayPrice: resJson.data[0].price_perday
@@ -462,8 +488,9 @@ export default function BookingPage(props) {
                 noOfHoursBooking: diffDuration.hours(),
                 noOfMinutesBooking: diffDuration.minutes(),
                 bookMilliseconds: diffDuration.asMilliseconds(),
+                bookingDays:orderPrice,
                 homeClening: cleaning,
-                petFee: cpettt,
+                petFee: petfees,
                 startTime: strtnumber,
                 endTime: endnumber,
               });
@@ -505,20 +532,9 @@ export default function BookingPage(props) {
               const diffDuration = moment.duration(diff);
               const diffInMs = new Date(date2) - new Date(date1);
               const diffInDays = diffInMs / (1000 * 60 * 60 * 24);
-              // console.log(
-              //   "Total Duration in millis:",
-              //   diffDuration.asMilliseconds()
-              // );
-              // console.log("Days:", diffDuration.days());
-              // console.log("Hours:", diffDuration.hours());
-              // console.log("Minutes:", diffDuration.minutes());
+          
               var ordercost = 0;
-              // if (service_name === "EXP") {
-              //   const ordercosttime =
-              //     diffDuration.hours() + (diffDuration.minutes() !== 0 ? 1 : 0);
-              //   var dayyy = diffDuration.days() * 24;
-              //   ordercost = (dayyy + ordercosttime) * resJson.data.perhour;
-              // } else {
+           
               const ordercosttime =
                 diffDuration.hours() !== 0 || diffDuration.minutes() !== 0
                   ? 1
@@ -530,11 +546,19 @@ export default function BookingPage(props) {
               // }
               // console.log("ordercost", resJson.data[0].price_perday);
               let youngDriverCost = 0;
-              if (getAge(birth) < 18 || getAge(birth) <= 25) {
-                youngDriverCost = (ordercost / 100) * 10;
-              } else {
+              if(getAge(birth)!==0)
+              {
+                if (getAge(birth) < 18 || getAge(birth) <= 25) {
+                  youngDriverCost = (ordercost / 100) * 10;
+                } else {
+                  youngDriverCost = 0;
+                }
+  
+              }
+              else{
                 youngDriverCost = 0;
               }
+
               const instt = resJson.data.insuranceAmount
                 ? resJson.data.insuranceAmount
                 : 0;
@@ -544,17 +568,19 @@ export default function BookingPage(props) {
               const cpettt = resJson.data[0].petAllowance
                 ? resJson.data[0].petAllowance
                 : 0;
-              const deposittt = ordercost * 2;
+              const deposittt = ordercost * 1;
               const totalBill =
-                ordercost +
-                instt +
-                deposittt +
-                cleaning +
-                cpettt +
-                youngDriverCost +
+                Number(ordercost) +
+                Number(deposittt) +
+                Number(cpettt*orderPrice)+
+                Number(cleaning *orderPrice)+
+                Number(instt*orderPrice)+
+                Number(youngDriverCost) +
                 (ordercost * Number(resJson.data[0].tax)) / 100 +
                 (ordercost * 20) / 100;
-             // console.log("totalBill", totalBill);
+             console.log("totalBill", orderPrice);
+             console.log("totalBill", totalBill);
+             console.log("totalBill", totalBill);
               setBillDetails({
                 ...detailsBill,
                 tripCost: ordercost,
@@ -574,6 +600,7 @@ export default function BookingPage(props) {
                 noOfMinutesBooking: diffDuration.minutes(),
                 bookMilliseconds: diffDuration.asMilliseconds(),
                 homeClening: cleaning,
+                bookingDays:orderPrice,
                 petFee: cpettt,
                 startTime: strtnumber,
                 endTime: endnumber,
@@ -607,6 +634,7 @@ export default function BookingPage(props) {
                 defaultEnd.hour +
                 ":" +
                 defaultEnd.minute;
+
               const defaultEndDate = moment(newDifferenrEnd).format();
               const date1 = new Date(defaultStartDate);
               const date2 = new Date(defaultEndDate);
@@ -616,40 +644,42 @@ export default function BookingPage(props) {
               const diffDuration = moment.duration(diff);
               const diffInMs = new Date(date2) - new Date(date1);
               const diffInDays = diffInMs / (1000 * 60 * 60 * 24);
-              // console.log(
-              //   "Total Duration in millis:",
-              //   diffDuration.asMilliseconds()
-              // );
-              // console.log("Days:", diffDuration.days());
-              // console.log("Hours:", diffDuration.hours());
-              // console.log("Minutes:", diffDuration.minutes());
+         
               var ordercost = 0;
 
               const ordercosttime =
                 diffDuration.hours() + (diffDuration.minutes() !== 0 ? 1 : 0);
               var dayyy = diffDuration.days() * 24;
-              ordercost = (dayyy + ordercosttime) * resJson.data.perhour;
+              ordercost = (dayyy + ordercosttime) * resJson.data[0].perhour;
 
-              // const ordercosttime =
-              //   diffDuration.hours() !== 0 || diffDuration.minutes() !== 0
-              //     ? 1
-              //     : 0;
-              // const orderPrice = diffDuration.days() + ordercosttime;
-              // ordercost = orderPrice * resJson.data.price_perday;
-              // }
+             
               let youngDriverCost = 0;
-              if (getAge(birth) < 18 || getAge(birth) <= 25) {
-                youngDriverCost = (ordercost / 100) * 10;
-              } else {
+              if(getAge(birth)!==0)
+              {
+                if (getAge(birth) < 18 || getAge(birth) <= 25) {
+                  youngDriverCost = (ordercost / 100) * 10;
+                } else {
+                  youngDriverCost = 0;
+                }
+  
+              }
+              else{
                 youngDriverCost = 0;
               }
-              const instt = resJson.data.insuranceAmount
+            
+
+           
+
+
+
+
+              const instt = resJson.data[0].insuranceAmount
                 ? resJson.data.insuranceAmount
                 : 0;
-              const cleaning = resJson.data.cleaningAmount
+              const cleaning = resJson.data[0].cleaningAmount
                 ? resJson.data.cleaningAmount
                 : 0;
-              const cpettt = resJson.data.petAllowance
+              const cpettt = resJson.data[0].petAllowance
                 ? resJson.data.petAllowance
                 : 0;
               const deposittt = ordercost * 2;
@@ -660,19 +690,21 @@ export default function BookingPage(props) {
                 cleaning +
                 cpettt +
                 youngDriverCost +
-                (ordercost * Number(resJson.data.tax)) / 100 +
+                (ordercost * Number(resJson.data[0].tax)) / 100 +
                 (ordercost * 20) / 100;
-            //  console.log("totalBill", totalBill);
+              console.log("totalBill", totalBill);
+              console.log("tax------------------",resJson.data[0].tax)
+              console.log("tax------------------",ordercost)
               setBillDetails({
                 ...detailsBill,
                 tripCost: ordercost,
                 insurence: instt,
                 securityDeposite: deposittt,
                 youngDriverFee: youngDriverCost,
-                tax: (ordercost * Number(resJson.data.tax)) / 100,
+                tax: (ordercost * Number(resJson.data[0].tax)) / 100,
                 serviceFee: (ordercost * 20) / 100,
                 TotalBill: totalBill,
-                perDayPrice: resJson.data.perhour ? resJson.data.perhour : 0,
+                perDayPrice: resJson.data[0].perhour ? resJson.data[0].perhour : 0,
                 newstartDate: defaultStartDate,
                 newendDate: defaultEndDate,
                 noOfDaysBooking: diffDuration.days(),
@@ -684,7 +716,7 @@ export default function BookingPage(props) {
                 startTime: strtnumber,
                 endTime: endnumber,
               });
-              setTaxValue(resJson.data.tax);
+              setTaxValue(resJson.data[0].tax);
               setNumberOfDays(diffInDays);
               setNumberOfDaysMs(diffDuration);
               setAllData(resJson.data[0] ? resJson.data[0] : resJson.data);
@@ -699,11 +731,8 @@ export default function BookingPage(props) {
     fetchMyAPI();
   }, []);
 
-  const filterPassedTime = (time) => {
-    const currentDate = new Date();
-    const selectedDate = new Date(time);
-    return currentDate.getTime() < selectedDate.getTime();
-  };
+
+
   const getAge = (dateString) => {
     var today = new Date();
     var birthDate = new Date(dateString);
@@ -714,209 +743,9 @@ export default function BookingPage(props) {
     }
     return age;
   };
-  const handleCalendarClose = () => {
-    const newStartDate = date.from;
-    const newEndDate = date.to;
-    const stdate = moment(startDate).format("HH:mm").split(":");
-    const newStTime = stdate[0] + "." + stdate[1];
-    const strtnumber = moment(newStTime, ["HH.mm"]).format("hh:mm a");
-    const enddate = moment(endDate).format("HH:mm").split(":");
-    const newEdTime = enddate[0] + "." + enddate[1];
-    const endnumber = moment(newEdTime, ["HH.mm"]).format("hh:mm a");
-    const newDifferenrStart =
-      newStartDate.year +
-      "-" +
-      newStartDate.month +
-      "-" +
-      newStartDate.day +
-      " " +
-      stdate[0] +
-      ":" +
-      stdate[1];
-    const modifyStartDate = moment(newDifferenrStart).format();
-    const newDifferenrEnd =
-      newEndDate.year +
-      "-" +
-      newEndDate.month +
-      "-" +
-      newEndDate.day +
-      " " +
-      enddate[0] +
-      ":" +
-      enddate[1];
-    const modifyEndDate = moment(newDifferenrEnd).format();
-    // const stdate = moment(startDate).format("HH:mm").split(":");
-    // const enddate = moment(endDate).format("HH:mm").split(":");
-    // date.from["hour"] = stdate[0];
-    // date.from["minute"] = stdate[1];
-    // date.to["hour"] = enddate[0];
-    // date.to["minute"] = enddate[1];
-    // const newstartDate = moment(date.from).subtract(1, "months").format();
-    // const newendDate = moment(date.to).subtract(1, "months").format();
-    // const newstartDate = moment(date.from).subtract(1, "months").format();
-    // const newendDate = moment(date.to).subtract(1, "months").format();
-    // console.log("============newstartDate====1======", newstartDate);
-    // console.log("============newendDate====1======", newendDate);
-    const date1 = new Date(modifyStartDate);
-    // var date1 = new Date(newstartDate);
-    //console.log("============newstartDate===2=======",date1.toISOString());
-    /// console.log("============newstartDate==========",date1.to);
-    // var date2 = new Date(newendDate);
-    const date2 = new Date(modifyEndDate);
-    const startDate1 = moment(date1.getTime());
-    const timeEnd1 = moment(date2.getTime());
-    const diff = timeEnd1.diff(startDate1);
-    const diffDuration = moment.duration(diff);
-    //setdateDuration(diffDuration.days() + ' Day ' + diffDuration.hours() + ' Hours ' + diffDuration.minutes() + ' Minutes')
-    // console.log("Total Duration in millis:", diffDuration.asMilliseconds());
-    // console.log("Days:", diffDuration.days());
-    // console.log("Hours:", diffDuration.hours());
-    // console.log("Minutes:", diffDuration.minutes());
 
-    // console.log("bpppp...", stdate[0]);
-    // console.log("bpppp...", stdate[1]);
 
-    // setData({
-    //   ...data,
-    //   username: val,
-    //   check_textInputChange: true,
-    //   SinupValidate: true,
-    // });
-    var ordercost = 0;
-    // console.log("=======12121======", service_name);
-    if (service_name === "EXP") {
-      const ordercosttime =
-        diffDuration.hours() + (diffDuration.minutes() !== 0 ? 1 : 0);
-      //   console.log("bpppp22221...", diffDuration.hours());
-      //  console.log("bpppp2222...", ordercosttime);
-      var dayyy = diffDuration.days() * 24;
-      ordercost = (dayyy + ordercosttime) * perhour;
-      // console.log("bpppp2222.44..", ordercost);
-      //  console.log("bpppp2222.44..",perhour );
-      const instt = insuranceAmount ? insuranceAmount : 0;
-      const cleaning = cleaningAmount ? cleaningAmount : 0;
-      const cpettt = petAllowance ? petAllowance : 0;
-      const deposittt = ordercost * 2;
-      // changeSelect(picupLocation ? picupLocation[0].cost : 0, 0);
-      const totalBill = ordercost + instt + deposittt + cleaning + cpettt;
-      //  +
-      // selectCost;
-      console.log("totalBill", totalBill);
-      setBillDetails({
-        ...detailsBill,
-        tripCost: ordercost,
-        insurence: insuranceAmount,
-        securityDeposite: deposittt,
-        tax: (ordercost * 18) / 100,
-        serviceFee: (ordercost * 20) / 100,
-        TotalBill: totalBill,
-        perDayPrice: perhour,
-        newstartDate: newDifferenrStart,
-        newendDate: newDifferenrEnd,
-        noOfDaysBooking: diffDuration.days(),
-        noOfHoursBooking: diffDuration.hours(),
-        noOfMinutesBooking: diffDuration.minutes(),
-        bookMilliseconds: diffDuration.asMilliseconds(),
-        homeClening: cleaning,
-        petFee: cpettt,
-        startTime: strtnumber,
-        endTime: endnumber,
-      });
-    } else {
-      const ordercosttime =
-        diffDuration.hours() !== 0 || diffDuration.minutes() !== 0 ? 1 : 0;
-      console.log("bpppp...", ordercosttime);
-      ordercost = (diffDuration.days() + ordercosttime) * price_perday;
-      let youngDriverCost = 0;
-      if (getAge(dateOfBirth) < 18 || getAge(dateOfBirth) <= 25) {
-        youngDriverCost = (ordercost / 100) * 10;
-      } else {
-        youngDriverCost = 0;
-      }
-      const instt = insuranceAmount ? insuranceAmount : 0;
-      const cleaning = cleaningAmount ? cleaningAmount : 0;
-      const cpettt = petAllowance ? petAllowance : 0;
-      const deposittt = ordercost * 2;
-      changeSelect(picupLocation ? picupLocation[0].cost : 0, 0);
-      const totalBill =
-       Number(ordercost)  +
-       Number(instt)  +
-       Number (deposittt) +
-      Number (cleaning) +
-        Number(cpettt) +
-        // Number(selectCost) +
-        Number(youngDriverCost) +
-        (ordercost * 18) / 100 +
-        (ordercost * 20) / 100;
-      //console.log("totalBill", totalBill);
-      setBillDetails({
-        ...detailsBill,
-        tripCost: ordercost,
-        insurence: insuranceAmount,
-        securityDeposite: deposittt,
-        youngDriverFee: youngDriverCost,
-        tax: (ordercost * 18) / 100,
-        serviceFee: (ordercost * 20) / 100,
-        TotalBill: totalBill,
-        perDayPrice: price_perday,
-        newstartDate: newDifferenrStart,
-        newendDate: newDifferenrEnd,
-        noOfDaysBooking: diffDuration.days(),
-        noOfHoursBooking: diffDuration.hours(),
-        noOfMinutesBooking: diffDuration.minutes(),
-        bookMilliseconds: diffDuration.asMilliseconds(),
-        homeClening: cleaning,
-        petFee: cpettt,
-        startTime: strtnumber,
-        endTime: endnumber,
-      });
-    }
 
-    setNumberOfDaysMs(diffDuration);
-
-    //   var msDiff = new Date(newendDate).getTime() - new Date(newstartDate).getTime();    //Future date - current date
-    //   console.log("bpppp...", msDiff);
-    //   var daysTill = Math.floor(msDiff / (1000 * 60 * 60 * 24));
-
-    //  console.log("bpppp...", daysTill);
-
-    //   console.log("newendDate...", newendDate);
-    //   const diffInMs = new Date(newendDate) - new Date(newstartDate);
-    //   const newdiffInDays = diffInMs / (1000 * 60 * 60 * 24);
-    //   console.log("newdiffInDays...", newdiffInDays);
-
-    //   const diffTime = new Date(stdate) - new Date(enddate);
-    //   const newdiffInTime= diffTime / (1000 * 60 * 60);
-    //   console.log("newdiffInDays...", newdiffInTime);
-
-    setNumberOfDays(diffDuration);
-
-    //   console.log("newstartDate..bpp.", date);
-    //   console.log("newstartDate.2.bpp.", startDate);
-    //   console.log("newstartDate.2322323.bpp. h:mm aa", moment(endDate).format("HH:mm"));
-    //   console.log("newstartDate.2322323.bpp. h:mm aa", moment(startDate).format("HH:mm"));
-    //   console.log("newstartDate.3.bpp.", endDate);
-
-    //   const stdate= moment(startDate).format("HH:mm");
-    //   const enddate= moment(endDate).format("HH:mm");
-
-    //   const timeAndDate = moment(date.from + ' ' + stdate);
-
-    //  /// {"hour": 15, "minute": 32}
-    //  console.log("========33232323--.", timeAndDate);
-
-    //   const newstartDate = moment(date.from).format();
-    //   const newendDate = moment(date.to).format();
-
-    //  // const newendDate = moment(date.to).format(moment(endDate).format("HH:mm"));
-    //   console.log("newstartDate...", newstartDate);
-    //   console.log("newendDate...", newendDate);
-    //   const diffInMs = new Date(newendDate) - new Date(newstartDate);
-    //   const newdiffInDays = diffInMs / (1000 * 60 * 60 * 24);
-    //   console.log("newdiffInDays...", newdiffInDays);
-
-    //    setNumberOfDays(newdiffInDays);
-  };
 
   const changeSelect = (cose, index) => {
     setCost(cose);
@@ -1015,7 +844,7 @@ export default function BookingPage(props) {
                         </div>
 
                         <div>
-                          <h6>cancellation not available for this booking</h6>
+                          <h6>Cancellation not available for this booking</h6>
                         </div>
                       </div>
                     )}
@@ -1023,10 +852,52 @@ export default function BookingPage(props) {
 
                   {daysMs === 0 ? null : (
                     <div className={booking_page_classes.booking_card}>
-                      <div className={booking_page_classes.trip_container}>
-                        <div style={{ textAlignLast: "left" }}>
+                      <div >
+                        <div style={{ textAlignLast: "left" ,width:"100%"}}>
                           <React.Fragment>
-                            <SmallHeading small_heading="Your trip:" />
+                            {/* <SmallHeading small_heading="Your trip:" /> */}
+                            <h5 className="pt-2 pb-2"> Your Trip: </h5>
+                            {service_name=="car"?
+                            
+                            <div>
+                                  
+                            <div style={{ display:"flex"}}>
+                              <input style={{width:"20px", marginRight:"10px"}} type="checkbox"
+                              
+                              checked={perFeesUserCon}
+                              onChange={checkHandler}
+
+                              id="petfee" name="petfee" />
+                              <>Do you have Pet : Pet Fee ({currency?.icon} {detailsBill?.petFee})</>
+                            </div>
+                            
+                            <div style={{ display:"flex" }}>
+                              <input style={{width:"20px", marginRight:"10px"}} type="checkbox" 
+                              checked={insuranceUserCon}
+                              onChange={checkInsurance}
+                              
+                              id="insurance" name="insurance" />
+                            
+                              <>Do you have a Insurance ? Insurance Fees ({currency?.icon} {detailsBill?.insurence}) </>
+                             </div>
+                            </div> 
+                            :null
+                          }
+
+                         {service_name=="home"?
+                          <div style={{ display:"flex"}}>
+                          <input style={{width:"20px", marginRight:"10px"}} type="checkbox"
+                          
+                          checked={perFeesUserCon}
+                          onChange={checkHandler}
+
+                          id="petfee" name="petfee" />
+                          <>Do you have Pet : Pet Fee ({currency?.icon} {detailsBill?.petFee})</>
+                          </div>
+                         :null}
+
+                          
+
                             <LeftHeading
                               left_heading={
                                 // Boolean(dateDuration) == false ? null : dateDuration
@@ -1150,27 +1021,48 @@ export default function BookingPage(props) {
                             <SmallHeading small_heading="Insurance" />{" "}
                           </div>
                           <div>
+                            {insuranceUserCon?
                             <SmallHeading
+                            small_heading={
+                              currency.icon + (detailsBill.insurence * detailsBill.bookingDays)
+                            }
+                          />
+                          :
+                          <SmallHeading
                               small_heading={
-                                currency.icon + detailsBill.insurence
+                                currency.icon + (0)
                               }
                             />
+                          }
+                            
                           </div>
                         </SpaceBetween>
                       ) : null}
-                      {service_name === "car" ? (
+
+                        {service_name === "car" || service_name === "home" ? (
                         <SpaceBetween>
                           <div>
                             {" "}
-                            <SmallHeading small_heading="Delivery Cost" />{" "}
+                            <SmallHeading small_heading="Pet Fee" />{" "}
                           </div>
                           <div>
+                            {perFeesUserCon?
                             <SmallHeading
-                              small_heading={currency.icon + selectCost}
-                            />
+                            small_heading={
+                              currency.icon + (detailsBill.petFee * detailsBill.bookingDays)
+                            }
+                          />
+                          :<SmallHeading
+                          small_heading={
+                            currency.icon + (0)
+                          }
+                        />
+                           }
+                            
                           </div>
                         </SpaceBetween>
                       ) : null}
+                   
                       {service_name === "car" ? (
                         <SpaceBetween>
                           <div>
@@ -1195,25 +1087,13 @@ export default function BookingPage(props) {
                           <div>
                             <SmallHeading
                               small_heading={
-                                currency.icon + detailsBill.homeClening
+                                currency.icon + (detailsBill.homeClening * detailsBill.bookingDays)
                               }
                             />
                           </div>
                         </SpaceBetween>
                       ) : null}
-                      {service_name === "home" ? (
-                        <SpaceBetween>
-                          <div>
-                            {" "}
-                            <SmallHeading small_heading="Pet Fee" />{" "}
-                          </div>
-                          <div>
-                            <SmallHeading
-                              small_heading={currency.icon + detailsBill.petFee}
-                            />
-                          </div>
-                        </SpaceBetween>
-                      ) : null}
+                    
                       {service_name === "home" ||
                       service_name === "car" ||
                       service_name === "EXP" ? (
@@ -1231,21 +1111,7 @@ export default function BookingPage(props) {
                           </div>
                         </SpaceBetween>
                       ) : null}
-                      {/* {service_name === "EXP" ? (
-                  <SpaceBetween>
-                    <div>
-                      {" "}
-                      <SmallHeading small_heading="Security Deposite" />{" "}
-                    </div>
-                    <div>
-                      <SmallHeading
-                        small_heading={
-                          currency.icon + detailsBill.securityDeposite
-                        }
-                      />
-                    </div>
-                  </SpaceBetween>
-                ) : null} */}
+                     
                       <hr />
                       {service_name === "car" ? (
                         <SpaceBetween>
@@ -1254,12 +1120,13 @@ export default function BookingPage(props) {
                             <LeftHeading left_heading="Total Price" />{" "}
                           </div>
                           <div>
+                         
                             <LeftHeading
                               left_heading={
                                 currency.icon +
-                                  Number(detailsBill.TotalBill) +
-                                    Number(selectCost)
-                                
+                                  (Number(detailsBill.TotalBill)
+                                  -(perFeesUserCon?0:(detailsBill.petFee * detailsBill.bookingDays))
+                                -(insuranceUserCon?0:(detailsBill.insurence * detailsBill.bookingDays)))
                               }
                             />
                           </div>
@@ -1275,10 +1142,14 @@ export default function BookingPage(props) {
                             <LeftHeading
                               left_heading={
                                 currency.icon +
-                                Number(
-                                  Number(detailsBill.TotalBill) +
-                                    Number(selectCost)
+                               
+                                  (Number(detailsBill.TotalBill)
+                                  -(perFeesUserCon?0:(detailsBill.petFee * detailsBill.bookingDays))
+                                  
+                                
                                 )
+                                   
+                                
                               }
                             />
                           </div>
