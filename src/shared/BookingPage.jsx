@@ -230,6 +230,7 @@ export default function BookingPage(props) {
       };
       let hostHomeData = {
         hostPayment: {
+          Tax: detailsBill.tax,
           hostPay: (detailsBill.tripCost * 90) / 100,
           homeCleaning: detailsBill.homeClening,
           petFee: detailsBill.petFee,
@@ -237,13 +238,15 @@ export default function BookingPage(props) {
             (detailsBill.tripCost * 90) / 100 +
             detailsBill.homeClening +
             detailsBill.petFee,
+          petConfirmation:perFeesUserCon,
         },
       };
 
       let hostExpData = {
         hostPayment: {
+          Tax: detailsBill.tax,
           hostPay: (detailsBill.tripCost * 90) / 100,
-          totalHostPay: (detailsBill.tripCost * 90) / 100,
+          totalHostPay: Number((detailsBill.tripCost * 90) / 100) +Number(detailsBill.tax),
         },
       };
       let uploadedImage1 = {
@@ -267,9 +270,14 @@ export default function BookingPage(props) {
       orderExpData.push(adminData);
       orderExpData.push(hostExpData);
       orderExpData.push(uploadedImage1);
-      //// console.log("========orderData=====",orderData)
+
+
+     console.log("========orderData=====",detailsBill.serviceFee)
+     console.log("========orderData2=====",Number((detailsBill.tripCost * 10) / 100))
+
+
       const adminCommission = Number(detailsBill.serviceFee)+ Number((detailsBill.tripCost * 10) / 100);
-      const totalExpHostPay = (detailsBill.tripCost * 95) / 100;
+      const totalExpHostPay = (detailsBill.tripCost * 90) / 100;
 
       const totalHostPay =
         (detailsBill.tripCost * 90) / 100 +
@@ -588,10 +596,11 @@ export default function BookingPage(props) {
                 securityDeposite: deposittt,
                 youngDriverFee: youngDriverCost,
                 tax: (ordercost * Number(resJson?.data?.[0]?.tax)) / 100,
+                taxPersentage:resJson.data[0].tax,
                 serviceFee: (ordercost * 20) / 100,
                 TotalBill: totalBill,
-                perDayPrice: resJson.data.price_perday
-                  ? resJson.data.price_perday
+                perDayPrice: resJson.data[0].price_perday
+                  ? resJson.data[0].price_perday
                   : 0,
                 newstartDate: defaultStartDate,
                 newendDate: defaultEndDate,
@@ -668,11 +677,7 @@ export default function BookingPage(props) {
               }
             
 
-           
-
-
-
-
+     
               const instt = resJson.data[0].insuranceAmount
                 ? resJson.data.insuranceAmount
                 : 0;
@@ -682,7 +687,7 @@ export default function BookingPage(props) {
               const cpettt = resJson.data[0].petAllowance
                 ? resJson.data.petAllowance
                 : 0;
-              const deposittt = ordercost * 2;
+              const deposittt = ordercost * 1;
               const totalBill =
                 ordercost +
                 instt +
@@ -702,6 +707,7 @@ export default function BookingPage(props) {
                 securityDeposite: deposittt,
                 youngDriverFee: youngDriverCost,
                 tax: (ordercost * Number(resJson.data[0].tax)) / 100,
+                taxPersentage:resJson.data[0].tax,
                 serviceFee: (ordercost * 20) / 100,
                 TotalBill: totalBill,
                 perDayPrice: resJson.data[0].perhour ? resJson.data[0].perhour : 0,
