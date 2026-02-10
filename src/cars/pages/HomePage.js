@@ -52,7 +52,7 @@ const HomePage = (props) => {
   console.log("startDate1", startDate1);
   const [endDate, setEndDate] = useState(new Date());
   const bannerArr = staticBanner.filter((item) => item.catType === selected);
-  const staticBannerImg = bannerArr[0] ? bannerArr[0].image[0].path : false;
+  const staticBannerImg = bannerArr[0] ? bannerArr[0]?.image[0]?.path : false;
   const [selectedFile, setSelectedFile] = useState({});
   const userProfile = localStorage.getItem("profileData");
   const getuserProfile = JSON.parse(userProfile);
@@ -770,7 +770,7 @@ const HomePage = (props) => {
                       <div>
                         {" "}
                         <img
-                          src={ConfigFile.ImageBaseUrl + item.image.path}
+                          src={ConfigFile.ImageBaseUrl + item?.image?.path}
                           alt=""
                         />{" "}
                         <p className={cars_header_classes.itemText}>
@@ -966,7 +966,7 @@ const HomePage = (props) => {
                         onClick={(e) => onSubClick(e, item)}
                       >
                         <img
-                          src={ConfigFile.BaseUrl + item.image.path}
+                          src={ConfigFile.BaseUrl + item?.image?.path}
                           alt=""
                           onError={({ currentTarget }) => {
                             currentTarget.onerror = null;
@@ -1070,7 +1070,7 @@ const HomePage = (props) => {
                           <div>
                             {" "}
                             <img
-                              src={ConfigFile.ImageBaseUrl + item.image.path}
+                              src={ConfigFile.ImageBaseUrl + item?.image?.path}
                               // alt={props.destination_name}
                             />{" "}
                             <button
@@ -1103,7 +1103,7 @@ const HomePage = (props) => {
                               // onClick={(e) => onSubClick(e, item)}
                             >
                               <img
-                                src={ConfigFile.BaseUrl + item.image.path}
+                                src={ConfigFile.BaseUrl + item?.image?.path}
                                 alt=""
                                 onError={({ currentTarget }) => {
                                   currentTarget.onerror = null;
@@ -1165,12 +1165,12 @@ const HomePage = (props) => {
      
               {cmsData.length > 0 ? (
                 <BookAndHostGrid
-                  host_img={ConfigFile.ImageBaseUrl + cmsData[0]?.image.path}
+                  host_img={ConfigFile.ImageBaseUrl + cmsData[0]?.image?.path}
                   host_heading={cmsData[0]?.title}
                   host_paragraph={cmsData[0]?.description}
                   book_heading={cmsData[1]?.title}
                   book_paragraph={cmsData[1]?.description}
-                  book_img={ConfigFile.ImageBaseUrl + cmsData[1]?.image.path}
+                  book_img={ConfigFile.ImageBaseUrl + cmsData[1]?.image?.path}
                 />
               ) : null}
 

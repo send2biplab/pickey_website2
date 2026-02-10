@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Container, Card } from "react-bootstrap";
 import SearchNavigation from "./SearchNavigation";
-import favourite_class from "../../src/shared/Favouritelist.module.scss";
+import favourite_class from "./Favouritelist.module.scss";
 import { ConfigFile } from "../service/ConfigFile";
 import WebService from "../service/WebService";
 import { Link } from "react-router-dom";

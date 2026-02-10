@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b49c04e2.css",
+    "main.js": "/static/js/main.cee2234b.js",
+    "static/js/760.db7e97a7.chunk.js": "/static/js/760.db7e97a7.chunk.js",
+    "static/js/239.612549da.chunk.js": "/static/js/239.612549da.chunk.js",
+    "static/js/206.a0a227d0.chunk.js": "/static/js/206.a0a227d0.chunk.js",
+    "static/media/hotel_jpg.jpg": "/static/media/hotel_jpg.29398abae160242f8bdd.jpg",
+    "static/media/experience_home_bg.png": "/static/media/experience_home_bg.67bf3fffcda3b5b392eb.png",
+    "static/media/travelogues_png.jpg": "/static/media/travelogues_png.c256930d88682c6ab7c2.jpg",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.b49c04e2.css",
+    "static/js/main.cee2234b.js"
+  ]
+}

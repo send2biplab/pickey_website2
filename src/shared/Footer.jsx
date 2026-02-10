@@ -90,7 +90,7 @@ export default function Footer() {
             </div>
           </div>
           <section>
-            <h2>© Pickey Powered by ENTERX INC. ALL RIGHTS RESERVED. </h2>
+            {/* <h2>© Pickey Powered by ENTERX INC. ALL RIGHTS RESERVED. </h2> */}
           </section>
         </Container>
       </section>
